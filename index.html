@@ -97,7 +97,8 @@ a.card:hover{border-left-color:var(--gold)}
 .abe{margin:0;max-width:none;line-height:1.8}
 @media(max-width:960px){.abc{grid-template-columns:1fr;gap:18px}.abw{margin-bottom:36px}.abq{margin-top:36px}}
 @media(max-width:760px){.abw{height:230px;margin-bottom:28px}.ab2 .lead{font-size:17px;margin-bottom:26px}.vals{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){header nav a,header nav a.nb{display:none!important}header .w{flex-wrap:nowrap}header nav{display:flex;align-items:center;gap:6px}.hero .btn{margin:0 10px 12px 0}.hero .btn.ghost{margin:0 0 12px 0}}
+.bg,.mm{display:none}
+@media(max-width:760px){header nav a,header nav a.nb{display:none!important}.bg{display:flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;padding:0 9px;margin-left:4px;background:none;border:1px solid #dbe2ec;border-radius:8px;cursor:pointer}.bg i{display:block;height:2px;background:var(--ink);border-radius:2px}header.open .mm{display:block;border-top:1px solid #dbe2ec;background:#fff}.mm a{display:block;padding:15px 22px;color:var(--ink);font-weight:600;font-size:16px;border-bottom:1px solid #eef2f7;text-decoration:none}header .w{flex-wrap:nowrap}header nav{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;flex-shrink:0}header .logo{min-width:0}header .logo img{max-width:100%;height:auto;max-height:32px;width:auto}.lang button{padding:4px 7px;margin-left:2px}.bg{width:38px;height:34px;margin-left:6px}.hero .btn{margin:0 10px 12px 0}.hero .btn.ghost{margin:0 0 12px 0}}
 .ab3{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
 .abt p{margin:0 0 16px;line-height:1.8}.abt .lead{font-size:18px;margin-bottom:22px;max-width:none}.abt .q{margin:26px 0}
 .abg{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:sticky;top:90px}
@@ -123,7 +124,9 @@ a.card:hover{border-left-color:var(--gold)}
 <nav>
 <a href="#urunler" data-t="n5"></a><a href="#hizmet" data-t="n1"></a><a href="#hakkimizda" data-t="n6"></a><a href="#iletisim" data-t="n4"></a><a class="btn nb" href="#iletisim" data-t="cta"></a>
 <span class="lang"><button data-l="tr">TR</button><button data-l="en">EN</button><button data-l="de">DE</button></span>
-</nav></div></header>
+<button class="bg" id="bg" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</nav></div>
+<div class="mm" id="mm"><a href="#urunler" data-t="n5"></a><a href="#hizmet" data-t="n1"></a><a href="#hakkimizda" data-t="n6"></a><a href="#iletisim" data-t="n4"></a></div></header>
 
 <main id="top">
 <div class="hero"><div class="w">
@@ -379,6 +382,12 @@ document.getElementById("f").onsubmit=function(e){
  var w=null;try{w=window.open(u,"_blank")}catch(x){}
  if(!w)location.href=u;
 };
+
+(function(){var h=document.querySelector("header"),b=document.getElementById("bg");
+function c(){h.classList.remove("open");b.setAttribute("aria-expanded","false")}
+b.onclick=function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false")};
+document.querySelectorAll("#mm a").forEach(function(a){a.addEventListener("click",c)});
+window.addEventListener("resize",function(){if(innerWidth>760)c()})})();
 </script>
 </body>
 </html>
