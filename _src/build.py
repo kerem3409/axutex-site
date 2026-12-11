@@ -9,11 +9,11 @@ SRC = open(os.path.join(ROOT, "_src", "index.html"), encoding="utf-8").read()
 
 META = {
     "tr": ("AXUTEX | Tekstil Üretimi · Aydın",
-           "AXUTEX: Aydın’da kesim, nakış, dikim, ütü ve paketleme. Markalara özel üretim, marka geliştirme ve kurumlara özel iş kıyafetleri."),
+           "AXUTEX: Aydın’da kesim, nakış, dikim, ütü ve paketleme. Markalara özel üretim, marka geliştirme ve kurumlara özel iş kıyafetleri. Küçük adetler, aylık 20.000 adet kapasite."),
     "en": ("AXUTEX | Clothing Manufacturer in Türkiye – Private Label & Workwear",
-           "Clothing manufacturer in Aydın, Türkiye: private label and contract manufacturing, cutting, embroidery, sewing and packing, custom workwear and stock products."),
+           "Clothing manufacturer in Aydın, Türkiye: private label and contract manufacturing, cutting, embroidery, sewing and packing, custom workwear and stock products. Small quantities welcome."),
     "de": ("AXUTEX | Bekleidungshersteller in der Türkei – Private Label & Lohnfertigung",
-           "Bekleidungshersteller in Aydın, Türkei: Private Label und Lohnfertigung, Zuschnitt, Stickerei, Nähen und Verpackung, individuelle Arbeitskleidung und Lagerware. Ansprechpartner in Deutschland."),
+           "Bekleidungshersteller in Aydın, Türkei: Private Label und Lohnfertigung, Zuschnitt, Stickerei, Nähen und Verpackung, individuelle Arbeitskleidung und Lagerware. Kleine Stückzahlen möglich, Ansprechpartner in Deutschland."),
 }
 PATH = {"tr": "", "en": "en/", "de": "de/"}
 LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE"}
@@ -78,7 +78,7 @@ a{color:#1f3b73}.back{display:inline-block;margin-bottom:8px}img{display:block}<
 <a class="back" href="de/">← Zur Startseite</a>
 <img src="images/logo.png" alt="AXUTEX" width="203" height="38">
 <h1>Impressum</h1>
-<p><b>AXUTEX</b><br>Ortaklar Mah. 1424. Sokak No: 38 D<br>09330 Germencik / Aydın<br>Türkei</p>
+<p><b>AXUTEX</b><br>Rechtsform: Limited Şirketi (Gesellschaft mit beschränkter Haftung nach türkischem Recht)<br>Ortaklar Mah. 1424. Sokak No: 38 D<br>09330 Germencik / Aydın<br>Türkei</p>
 <p>Telefon (Türkei): <a href="tel:+905367040944">+90 536 704 09 44</a><br>
 Ansprechpartner in Deutschland: <a href="tel:+491776066511">+49 177 6066511</a><br>
 E-Mail: <a href="mailto:info@axutex.com">info@axutex.com</a></p>
