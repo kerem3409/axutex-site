@@ -105,48 +105,35 @@ def reach_map(lang, p):
     t = T[lang]
     W, H = MAP["W"], MAP["H"]
     ox, oy = MAP["origin"]
-
-    pts = [xy for k_, xy in MAP["de"].items() if k_ != "label"] + list(MAP["others"].values())
-    angs = sorted(math.atan2(oy - y, x - ox) for x, y in pts)
+    cities = MAP["cities"]
+    eu = [c["xy"] for c in cities.values() if c["g"] != "tr"]
+    angs = sorted(math.atan2(oy - y, x - ox) for x, y in eu)
     mid = (angs[0] + angs[-1]) / 2
 
-    def curve(x, y, bend=0.0):
-        # fan the routes out: the farther a route points from the middle direction, the more it bows outwards
+    def curve(x, y, group):
+        # European routes fan out: the farther from the middle direction, the more a route bows outwards
         dx, dy = x - ox, y - oy
         L = math.hypot(dx, dy)
-        a = math.atan2(-dy, dx)
-        k = 0.06 - 1.1 * (a - mid) + bend
+        k = 0.25 if group == "tr" else 0.06 - 1.1 * (math.atan2(-dy, dx) - mid)
         nx, ny = dy / L, -dx / L
         cx, cy = (ox + x) / 2 - nx * L * k, (oy + y) / 2 - ny * L * k
         return "M%.1f,%.1fQ%.1f,%.1f %.1f,%.1f" % (ox, oy, cx, cy, x, y)
 
-    routes, cities, labels = [], [], []
-    k = 0
-    for name, (x, y) in MAP["de"].items():
-        if name == "label":
-            continue
-        d = curve(x, y)
-        delay = "%.2fs" % (k * 0.5)
-        routes.append('<path class="rt-base de" d="%s" marker-end="url(#ra)"/><path class="rt-glow" d="%s" pathLength="1000" style="--d:%s"/>' % (d, d, delay))
-        cities.append('<circle class="rt-city" cx="%.1f" cy="%.1f" r="4.5" style="--d:%s"/>' % (x, y, delay))
-        k += 1
-    LBL = {"nl": (-10, -8, "end"), "be": (-10, 12, "end"), "fr": (-10, 16, "end"), "gb": (-10, -6, "end"), "dk": (9, -6, "start"),
-           "se": (9, -4, "start"), "pl": (10, -6, "start"), "cz": (10, 16, "start"), "at": (10, 14, "start"), "ch": (-10, 16, "end"), "it": (-10, 16, "end")}
-    for name, (x, y) in MAP["others"].items():
-        d = curve(x, y)
-        delay = "%.2fs" % (k * 0.5 % 5.6)
-        routes.append('<path class="rt-base" d="%s" marker-end="url(#ra)"/><path class="rt-glow" d="%s" pathLength="1000" style="--d:%s"/>' % (d, d, delay))
-        cities.append('<circle class="rt-city" cx="%.1f" cy="%.1f" r="3.5" style="--d:%s"/>' % (x, y, delay))
-        dx, dy, anc = LBL[name]
-        labels.append('<text class="rt-label minor" x="%.1f" y="%.1f" text-anchor="%s">%s</text>' % (x + dx, y + dy, anc, esc(t["c_" + name])))
-        k += 1
-    lx, ly = MAP["de"]["label"]
-    labels.append('<text class="rt-label big" x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (lx - 4, ly + 6, esc(t["c_de"])))
+    routes, dots, labels = [], [], []
+    for n, (key, c) in enumerate(cities.items()):
+        x, y = c["xy"]
+        d = curve(x, y, c["g"])
+        delay = "%.2fs" % (n * 0.28 % 5.6)
+        cls = "rt-base de" if c["g"] in ("de", "tr") else "rt-base"
+        routes.append('<path class="%s" d="%s" marker-end="url(#ra)"/><path class="rt-glow" d="%s" pathLength="1000" style="--d:%s"/>' % (cls, d, d, delay))
+        dots.append('<circle class="rt-city" cx="%.1f" cy="%.1f" r="%s" style="--d:%s"/>' % (x, y, "5" if c["lvl"] == "big" else "3.6", delay))
+        dx, dy, anc = c["off"]
+        labels.append('<text class="rt-label %s" x="%.1f" y="%.1f" text-anchor="%s">%s</text>' % (c["lvl"], x + dx, y + dy, anc, esc(t["m_" + key])))
     labels.append('<text class="rt-label org" x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (ox, oy + 30, esc(t["c_or"])))
     svg = ('<svg viewBox="0 0 %d %d" aria-hidden="true"><defs><marker id="ra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">'
            '<path d="M1,1L9,5L1,9" fill="none" stroke="#7ff0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>'
            '<g>%s</g><g>%s</g><circle class="rt-ring" cx="%.1f" cy="%.1f" r="7"/><circle class="rt-origin" cx="%.1f" cy="%.1f" r="6"/><g>%s</g></svg>') % (
-        W, H, "".join(routes), "".join(cities), ox, oy, ox, oy, "".join(labels))
+        W, H, "".join(routes), "".join(dots), ox, oy, ox, oy, "".join(labels))
     return '<div class="reach-map" role="img" aria-label="%s"><img src="%simages/avrupa-harita.svg" alt="" width="%d" height="%d" loading="lazy">%s</div>' % (
         esc(t["re_a"]), p, W, H, svg)
 

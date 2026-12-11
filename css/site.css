@@ -162,12 +162,12 @@ footer a{color:inherit}
 .rt-origin{fill:#7ff0f8}
 .rt-ring{fill:none;stroke:#7ff0f8;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:rt-ring 2.4s ease-out infinite}
 .rt-label{fill:#fff;font:600 15px "Segoe UI",system-ui,sans-serif;paint-order:stroke;stroke:var(--deep);stroke-width:4px;stroke-linejoin:round}
-.rt-label.big{fill:#7ff0f8;font-size:24px;font-weight:700}
+.rt-label.big{fill:#7ff0f8;font-size:22px;font-weight:700}.rt-label.mid{font-size:16px}
 .rt-label.org{fill:#7ff0f8;font-size:19px}
 @keyframes rt-flow{0%{stroke-dashoffset:1055}55%,100%{stroke-dashoffset:-55}}
 @keyframes rt-ping{0%,50%{transform:scale(1)}58%{transform:scale(1.9)}70%,100%{transform:scale(1)}}
 @keyframes rt-ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
-@media(max-width:860px){.reach{padding:56px 0}.reach-grid{grid-template-columns:1fr;gap:26px}.rt-label{font-size:22px;stroke-width:6px}.rt-label.big{font-size:34px}.rt-label.org{font-size:26px}.rt-label.minor{display:none}}
+@media(max-width:860px){.reach{padding:56px 0}.reach-grid{grid-template-columns:1fr;gap:26px}.rt-label{font-size:22px;stroke-width:6px}.rt-label.big{font-size:32px}.rt-label.mid{font-size:24px}.rt-label.org{font-size:26px}.rt-label.minor{display:none}}
 @media(prefers-reduced-motion:reduce){.rt-glow{display:none}.rt-city,.rt-ring{animation:none}}
 /* ---- katalog ---- */
 .ktabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
