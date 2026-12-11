@@ -204,3 +204,13 @@ footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underlin
 .fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:760px){.fgrid{grid-template-columns:1fr;gap:22px}}
 
+.icards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
+.icards>div{background:var(--paper);border-top:3px solid var(--gold);padding:20px}
+.alt .icards>div{background:#fff}
+.icards b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+.icards span{color:var(--mute);font-size:15px;line-height:1.55}
+.icards.c2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.conds b{font:700 34px Georgia,serif}
+.sub{margin:34px 0 14px;font-size:20px}
+.note{color:var(--mute);margin-top:18px;max-width:46em}
+#ozel .chips span{background:var(--paper)}
