@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="images/favicon.png">
 <title>AXUTEX | Tekstil Üretimi · Aydın</title>
 <meta name="description" content="AXUTEX: Aydın’da kesim, nakış, dikim, ütü ve paketleme. Markalara özel üretim, marka geliştirme ve kurumlara özel iş kıyafetleri. Küçük adetler, aylık 20.000 adet kapasite.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="css/site.css?v=202612111828">
 <link rel="canonical" href="https://kerem3409.github.io/axutex-site/">
 <link rel="alternate" hreflang="tr" href="https://kerem3409.github.io/axutex-site/">
 <link rel="alternate" hreflang="en" href="https://kerem3409.github.io/axutex-site/en/">
@@ -17,155 +18,33 @@
 <meta property="og:url" content="https://kerem3409.github.io/axutex-site/">
 <meta property="og:image" content="https://kerem3409.github.io/axutex-site/images/hero.jpg">
 <meta property="og:locale" content="tr_TR">
-<script>try{var s=localStorage.getItem("axl");if(!s&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))s=(navigator.language||"").slice(0,2);if(s==="de"||s==="en")location.replace(s+"/"+location.hash)}catch(x){}</script>
-<style>
-:root{--ink:#012449;--deep:#021a35;--gold:#0f9fae;--paper:#eef1f5;--white:#fff;--text:#27304a;--mute:#5c6785}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font:17px/1.6 "Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--text);background:var(--white)}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.15;font-weight:700}
-a{color:inherit}
-.w{max-width:1080px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:5;background:#fff;color:var(--ink);border-bottom:1px solid #dbe2ec}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
-.logo{display:block;line-height:0}
-.logo img{height:38px;width:auto;display:block}
-nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-nav a{text-decoration:none;font-size:15px;opacity:.9}
-nav a:hover{opacity:1;color:#00798a}
-.lang a{display:inline-block;text-decoration:none;background:none;border:1px solid #b9c3d3;color:var(--ink);padding:4px 9px;margin-left:4px;border-radius:4px;cursor:pointer;font:inherit;font-size:13px}
-.lang a.on{background:var(--gold);border-color:var(--gold);color:var(--deep);font-weight:700}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.hero{background:linear-gradient(90deg,rgba(2,26,53,.94) 0%,rgba(2,26,53,.82) 45%,rgba(2,26,53,.05) 100%),url(images/hero.jpg) center/cover no-repeat var(--ink);color:#fff;padding:44px 0 40px;border-bottom:6px dashed var(--gold)}
-@media(max-width:760px){.hero{background:linear-gradient(rgba(2,26,53,.95),rgba(2,26,53,.93)),url(images/hero.jpg) 70% center/cover no-repeat var(--ink)}}
-.hero h1{color:#fff;font-size:clamp(30px,4.4vw,46px);max-width:14em}
-.hero p{max-width:30em;margin:16px 0 24px;font-size:17px;opacity:.9}
-.btn{display:inline-block;background:var(--gold);color:var(--deep);padding:13px 26px;border-radius:4px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.btn.ghost{background:none;border:2px solid #ffffff88;color:#fff;margin-left:10px}
-section{padding:72px 0}
-section h2{font-size:clamp(26px,4vw,38px);margin-bottom:12px}
-.lead{color:var(--mute);max-width:38em;margin-bottom:34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.card{background:var(--paper);padding:26px;border-left:4px solid var(--ink)}
-.card h3{font-size:21px;margin-bottom:8px}
-.card p{color:var(--mute);font-size:16px}
-.alt{background:var(--paper)}
-.alt .card{background:var(--white)}
-.steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px}
-.steps li{counter-increment:s;padding-top:18px;border-top:3px dashed var(--gold)}
-.steps li::before{content:counter(s);display:block;font:700 30px Georgia,serif;color:var(--ink)}
-.steps b{display:block;margin:4px 0;color:var(--ink)}
-.steps span{color:var(--mute);font-size:15px}
-.brand{background:var(--deep);color:#e6e9f2}
-.brand h2{color:#fff}
-.brand .lead{color:#b7bfd6}
-.brand ul{padding-left:20px;max-width:40em}
-.brand li{margin:8px 0}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-@media(max-width:760px){.contact{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
-form{display:grid;gap:12px}
-label{font-size:14px;color:var(--mute)}
-input,textarea{width:100%;padding:11px;border:1px solid #b9c0d3;border-radius:4px;font:inherit}
-textarea{min-height:130px}
-address{font-style:normal}
-address p{margin:8px 0}
-footer{background:var(--deep);color:#b7bfd6;padding:26px 0;font-size:14px;text-align:center}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.ph{margin:0;aspect-ratio:4/3;position:relative;overflow:hidden;background:repeating-linear-gradient(45deg,#dfe4ee,#dfe4ee 10px,#e9edf4 10px,#e9edf4 20px);border-bottom:3px dashed var(--gold)}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.pg{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.pg .card{padding:0;border:0;background:var(--paper)}
-.pg h3{padding:14px 16px;font-size:19px;margin:0}
-.cat{margin-top:34px;background:var(--ink);color:#fff;padding:30px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.cat h3{color:#fff;font-size:22px}
-.cat p{opacity:.85;max-width:34em}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
-.logos div{height:84px;border:2px dashed #b9c0d3;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px}
-details{border-top:1px solid #cfd5e3;padding:16px 0;max-width:46em}
-summary{cursor:pointer;font-weight:600;color:var(--ink)}
-details p{margin-top:8px;color:var(--mute)}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
-.nb{padding:7px 16px;font-size:14px;margin-left:4px;opacity:1}
-nav a.nb:hover{color:var(--deep)}
-a.card{display:block;text-decoration:none;color:inherit}
-a.card:hover{border-left-color:var(--gold)}
-.sub{font-size:22px;margin:34px 0 14px}
-#urunler .pg{grid-template-columns:repeat(3,1fr)}
-#urunler{padding-top:40px}
-#urunler .lead{margin-bottom:20px}
-@media(max-width:760px){#urunler .pg{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:420px){#urunler .pg h3{font-size:16px;padding:10px 12px}}
-@media(max-width:760px){.logo img{height:30px;width:auto}}
-#urunler .pg h3{padding:14px 16px 4px}
-#urunler .pg .card p{padding:0 16px 16px;font-size:14px;line-height:1.5}
-.q{border-left:4px solid var(--gold);padding-left:16px;color:var(--ink);font-weight:600;margin-top:18px}
-.ab2 .lead{margin-bottom:36px;max-width:none;font-size:19px;text-wrap:balance}
-.abw{aspect-ratio:auto;height:440px;margin-bottom:56px}.abw img{object-position:center 18%}
-.abc{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-bottom:0}.abc p{margin:0;line-height:1.8}
-.abq{border-left:4px solid var(--gold);padding-left:16px;color:var(--ink);font-weight:600;font-size:18px;margin:56px 0 24px}
-.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:44px}
-.vals div{background:#fff;border-top:3px solid var(--gold);padding:24px 16px;font-weight:700;color:var(--ink);text-align:center;box-shadow:0 1px 3px rgba(2,26,53,.08)}
-.abe{margin:0;max-width:none;line-height:1.8}
-@media(max-width:960px){.abc{grid-template-columns:1fr;gap:18px}.abw{margin-bottom:36px}.abq{margin-top:36px}}
-@media(max-width:760px){.abw{height:230px;margin-bottom:28px}.ab2 .lead{font-size:17px;margin-bottom:26px}.vals{grid-template-columns:1fr 1fr}}
-.bg,.mm{display:none}
-@media(max-width:760px){header nav a,header nav a.nb{display:none!important}.bg{display:flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;padding:0 9px;margin-left:4px;background:none;border:1px solid #dbe2ec;border-radius:8px;cursor:pointer}.bg i{display:block;height:2px;background:var(--ink);border-radius:2px}header.open .mm{display:block;border-top:1px solid #dbe2ec;background:#fff}.mm a{display:block;padding:15px 22px;color:var(--ink);font-weight:600;font-size:16px;border-bottom:1px solid #eef2f7;text-decoration:none}header .w{flex-wrap:nowrap}header nav{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;flex-shrink:0}header .logo{min-width:0}header .logo img{max-width:100%;height:auto;max-height:32px;width:auto}.lang a{padding:4px 7px;margin-left:2px}.bg{width:38px;height:34px;margin-left:6px}.hero .btn{margin:0 10px 12px 0}.hero .btn.ghost{margin:0 0 12px 0}}
-.ab3{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
-.abt p{margin:0 0 16px;line-height:1.8}.abt .lead{font-size:18px;margin-bottom:22px;max-width:none}.abt .q{margin:26px 0}
-.abg{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:sticky;top:90px}
-.abg .ph{aspect-ratio:auto}.abg .g1{grid-column:1/3;height:400px}.abg .g1 img{object-position:center 20%}.abg .g2,.abg .g3{height:230px}
-@media(max-width:960px){.ab3{grid-template-columns:1fr;gap:32px}.abg{position:static}}
-@media(max-width:760px){.abg .g1{height:220px}.abg .g2,.abg .g3{height:130px}}
-#hizmet .card{padding:0;display:flex;flex-direction:column;overflow:hidden}
-#hizmet .card figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:#dfe5ee}
-#hizmet .card figure img{width:100%;height:100%;object-fit:cover;display:block}
-#hizmet .card .tx{padding:20px 22px 24px}
-@media(max-width:760px){#hizmet .card figure{aspect-ratio:16/10}}
-.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 20px 12px 16px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.28)}
-.wa:hover{background:#1fb855}
-@media(max-width:760px){.wa{padding:14px;right:14px;bottom:14px}.wa span{display:none}}
-.fh{font-size:14px;color:var(--mute);margin:0}
-.fb{display:flex;flex-wrap:wrap;gap:10px}.fb .btn{margin:0}.btn.alt2{background:none;border:2px solid var(--ink);color:var(--ink)}
-footer a{color:inherit}
-.facts{background:#f3f5f9;padding:26px 0;border-bottom:1px solid #e3e7ef}.facts .w{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.facts b{display:block;font-size:24px;line-height:1.2;color:var(--deep)}.facts span{color:var(--mute);font-size:15px}
-@media(max-width:760px){.facts .w{grid-template-columns:1fr 1fr}.facts b{font-size:20px}}
-.callb{display:none;position:fixed;right:14px;bottom:78px;z-index:60;width:54px;height:54px;border-radius:50%;background:var(--gold);align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28)}
-@media(max-width:760px){.callb{display:flex}}
-</style>
+<script>try{var s=localStorage.getItem("axl");if(!s&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))s=(navigator.language||"").slice(0,2);var u={en:"en/",de:"de/"}[s];if(u)location.replace(u+location.search+location.hash)}catch(x){}</script>
 </head>
 <body>
-<header><div class="w">
-<a class="logo" href="#top" aria-label="AXUTEX"><img src="images/logo.png" alt="AXUTEX" width="203" height="38"></a>
-<nav>
-<a href="#urunler" data-t="n5">Ürünler</a><a href="#hizmet" data-t="n1">Hizmetler</a><a href="#hakkimizda" data-t="n6">Hakkımızda</a><a href="#iletisim" data-t="n4">İletişim</a><a class="btn nb" href="#iletisim" data-t="cta">Teklif alın</a>
-<span class="lang"><a data-l="tr" href="./">TR</a><a data-l="en" href="en/">EN</a><a data-l="de" href="de/">DE</a></span>
-<button class="bg" id="bg" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
-</nav></div>
-<div class="mm" id="mm"><a href="#urunler" data-t="n5">Ürünler</a><a href="#hizmet" data-t="n1">Hizmetler</a><a href="#hakkimizda" data-t="n6">Hakkımızda</a><a href="#iletisim" data-t="n4">İletişim</a></div></header>
-
-<main id="top">
+<header class="site-header"><div class="w nav-wrap">
+<a class="logo" href="./" aria-label="AXUTEX"><img src="images/logo.png" alt="AXUTEX" width="203" height="38"></a>
+<nav class="main-nav" id="mm"><a href="./" class="active" aria-current="page">Ana Sayfa</a><a href="urunler.html">Ürünlerimiz</a><a href="is-elbiseleri.html">İş Elbiseleri</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a><a class="btn mobile-cta" href="iletisim.html" data-t="cta">Teklif alın</a></nav>
+<div class="header-lang" role="group" aria-label="Language"><span class="is-current" aria-current="true">TR</span><a data-l="en" href="en/" hreflang="en" lang="en">EN</a><a data-l="de" href="de/" hreflang="de" lang="de">DE</a></div>
+<a class="btn header-cta" href="iletisim.html" data-t="cta">Teklif alın</a>
+<button class="menu-toggle" id="bg" type="button" aria-label="Menü" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
+</div></header>
+<main>
 <div class="hero"><div class="w">
 <h1 data-t="h1">Tekstilde Üretim Gücünüz.</h1>
 <p data-t="h1p">Üretim altyapımız ve sektörel deneyimimizle markalara özel üretim, toptan satış ve iş kıyafetleri alanlarında ihtiyacınıza uygun çözümler sunuyoruz.</p>
-<a class="btn" href="#iletisim" data-t="cta">Teklif alın</a><a class="btn ghost" href="#hizmet" data-t="cta2">Hizmetlerimiz</a>
+<a class="btn" href="iletisim.html" data-t="cta">Teklif alın</a><a class="btn ghost" href="#hizmet" data-t="cta2">Hizmetlerimiz</a>
 </div></div>
 <div class="facts"><div class="w"><div><b data-t="f1n">2009'dan beri</b><span data-t="f1">tekstil üretiminde</span></div><div><b data-t="f2n">20.000 adet</b><span data-t="f2">aylık üretim kapasitesi</span></div><div><b data-t="f3n">Küçük adetler</b><span data-t="f3">de üretilir</span></div><div><b data-t="f4n">Almanya</b><span data-t="f4">irtibat kişisi</span></div></div></div>
-
-<section id="urunler"><div class="w">
-<h2 data-t="pg">Ürün gruplarımız</h2><p class="lead" data-t="pgp">Üretim yaptığımız başlıca ürün grupları. Listede olmayan bir ürün için de bize yazabilirsiniz.</p>
-<div class="grid pg"><div class="card"><figure class="ph"><img src="images/urun-1.jpg" alt="AXUTEX – Sweatshirt" onerror="this.remove()"></figure><h3 data-t="g1">Sweatshirt</h3><p data-t="gd1">2 ve 3 iplik kumaşlardan, kapüşonlu modeller dahil sweatshirt koleksiyonları</p></div><div class="card"><figure class="ph"><img src="images/urun-2.jpg" alt="AXUTEX – Tişört" onerror="this.remove()"></figure><h3 data-t="g2">Tişört</h3><p data-t="gd2">Polo yaka ve sıfır yaka tişörtler</p></div><div class="card"><figure class="ph"><img src="images/urun-3.jpg" alt="AXUTEX – Bluz" onerror="this.remove()"></figure><h3 data-t="g3">Bluz</h3><p data-t="gd3">Farklı kesim ve kumaşlarda bluz modelleri</p></div><div class="card"><figure class="ph"><img src="images/urun-4.jpg" alt="AXUTEX – Pijama ve takımlar" onerror="this.remove()"></figure><h3 data-t="g4">Pijama ve takımlar</h3><p data-t="gd4">Pijama takımları ve şortlu takımlar</p></div><div class="card"><figure class="ph"><img src="images/urun-5.jpg" alt="AXUTEX – İş kıyafetleri" onerror="this.remove()"></figure><h3 data-t="g5">İş kıyafetleri</h3><p data-t="gd5">Kurumlara ve özel işletmelere özel iş elbiseleri; logo, renk ve kumaş size göre</p></div><div class="card"><figure class="ph"><img src="images/urun-6.jpg" alt="AXUTEX – Özel üretim" onerror="this.remove()"></figure><h3 data-t="g6">Özel üretim</h3><p data-t="gd6">Kendi tasarımınız veya numuneniz için size özel üretim</p></div></div>
-</div></section>
 
 <section id="hizmet" class="alt"><div class="w">
 <h2 data-t="sv">Hizmetlerimiz</h2><p class="lead" data-t="svp">Üretimin her aşaması tek ekipte toplanır; siparişiniz parçalara bölünmeden ilerler.</p>
 <div class="grid">
-<div class="card"><figure><img src="images/hizmet-1.jpg" alt="AXUTEX – Ürün geliştirme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s1">Ürün geliştirme</h3><p data-t="s1p">Ürün analizi, kumaş araştırması ve seçimi, kalıp geliştirme ve numune hazırlığı.</p></div></div>
-<div class="card"><figure><img src="images/hizmet-2.jpg" alt="AXUTEX – Kesim" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s2">Kesim</h3><p data-t="s2p">Modele ve kumaşa uygun, fireyi azaltan hassas kesim.</p></div></div>
-<div class="card"><figure><img src="images/hizmet-3.jpg" alt="AXUTEX – Nakış ve baskı" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s3">Nakış ve baskı</h3><p data-t="s3p">Logo ve desenleriniz için nakış ve baskı uygulamaları.</p></div></div>
-<div class="card"><figure><img src="images/hizmet-4.jpg" alt="AXUTEX – Dikim" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s4">Dikim</h3><p data-t="s4p">Deneyimli ekiple modelinize ve ölçü tablonuza uygun dikim.</p></div></div>
-<div class="card"><figure><img src="images/hizmet-5.jpg" alt="AXUTEX – Ütü ve paketleme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s5">Ütü ve paketleme</h3><p data-t="s5p">Ürünleriniz katlanıp etiketlenir, sevkiyata hazır teslim edilir.</p></div></div>
-<a class="card" href="#marka"><figure><img src="images/hizmet-6.jpg" alt="AXUTEX – Marka geliştirme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s6">Marka geliştirme</h3><p data-t="s6p">Model, etiket ve numuneden üretime, markanızın ilk koleksiyonunu birlikte çıkarırız.</p></div></a>
+<div class="card"><figure><img loading="lazy" src="images/hizmet-1.jpg" alt="AXUTEX – Ürün geliştirme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s1">Ürün geliştirme</h3><p data-t="s1p">Ürün analizi, kumaş araştırması ve seçimi, kalıp geliştirme ve numune hazırlığı.</p></div></div>
+<div class="card"><figure><img loading="lazy" src="images/hizmet-2.jpg" alt="AXUTEX – Kesim" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s2">Kesim</h3><p data-t="s2p">Modele ve kumaşa uygun, fireyi azaltan hassas kesim.</p></div></div>
+<div class="card"><figure><img loading="lazy" src="images/hizmet-3.jpg" alt="AXUTEX – Nakış ve baskı" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s3">Nakış ve baskı</h3><p data-t="s3p">Logo ve desenleriniz için nakış ve baskı uygulamaları.</p></div></div>
+<div class="card"><figure><img loading="lazy" src="images/hizmet-4.jpg" alt="AXUTEX – Dikim" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s4">Dikim</h3><p data-t="s4p">Deneyimli ekiple modelinize ve ölçü tablonuza uygun dikim.</p></div></div>
+<div class="card"><figure><img loading="lazy" src="images/hizmet-5.jpg" alt="AXUTEX – Ütü ve paketleme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s5">Ütü ve paketleme</h3><p data-t="s5p">Ürünleriniz katlanıp etiketlenir, sevkiyata hazır teslim edilir.</p></div></div>
+<a class="card" href="#marka"><figure><img loading="lazy" src="images/hizmet-6.jpg" alt="AXUTEX – Marka geliştirme" onerror="this.remove()"></figure><div class="tx"><h3 data-t="s6">Marka geliştirme</h3><p data-t="s6p">Model, etiket ve numuneden üretime, markanızın ilk koleksiyonunu birlikte çıkarırız.</p></div></a>
 </div></div></section>
 
 <section id="surec"><div class="w">
@@ -178,230 +57,40 @@ footer a{color:inherit}
 <li><b data-t="p5">Teslimat</b><span data-t="p5p">Ürünler anlaşılan tarihte sevk edilir.</span></li>
 </ol></div></section>
 
-<section id="stok" class="alt"><div class="w">
-<h2 data-t="sk">Stoktan hazır ürünler</h2><p class="lead" data-t="skp">Aşağıdaki ürünler stoğumuzda sürekli bulunur ve satışa açıktır. Sipariş süresini beklemeden temin edebilirsiniz.</p>
-<div class="grid">
-<div class="card"><h3 data-t="sk1">Etiketsiz (no name) alın</h3><p data-t="sk1p">Ürünleri markasız olarak alıp kendi satış kanallarınızda değerlendirin.</p></div>
-<div class="card"><h3 data-t="sk2">Kendi etiketinizle alın</h3><p data-t="sk2p">Ürünler için kendi etiketinizi bastırın ya da ekletin, markanıza özel hâliyle teslim alın.</p></div>
-</div>
-<h3 class="sub" data-t="sk4">Stoktaki ürünlerimiz</h3>
-<div class="grid pg"><div class="card"><figure class="ph"><img src="images/stok-1.jpg" alt="AXUTEX – Basic tişört" onerror="this.remove()"></figure><h3 data-t="t1">Basic tişört</h3></div><div class="card"><figure class="ph"><img src="images/stok-2.jpg" alt="AXUTEX – Sweatshirt" onerror="this.remove()"></figure><h3 data-t="t2">Sweatshirt</h3></div><div class="card"><figure class="ph"><img src="images/stok-3.jpg" alt="AXUTEX – Polo yaka tişört" onerror="this.remove()"></figure><h3 data-t="t3">Polo yaka tişört</h3></div><div class="card"><figure class="ph"><img src="images/stok-4.jpg" alt="AXUTEX – Kapüşonlu sweatshirt" onerror="this.remove()"></figure><h3 data-t="t4">Kapüşonlu sweatshirt</h3></div></div>
-<p style="margin-top:28px"><a class="btn" href="#iletisim" data-t="sk3">Stok bilgisi alın</a></p>
-</div></section>
-
 <section id="marka" class="brand"><div class="w">
 <h2 data-t="br">Markanızı birlikte kuralım</h2><p class="lead" data-t="brp">Elinizde fikir varsa yeterli. Gerisini adım adım ilerletiriz.</p>
 <ul><li data-t="b1">Sıfırdan yeni marka: model, etiket ve ilk koleksiyon</li><li data-t="b2">Mevcut markalar için düzenli ve zamanında üretim</li><li data-t="b3">Nakış, etiket ve paketlemeyi markanıza göre hazırlama</li></ul>
 </div></section>
 
-<section id="hakkimizda" class="alt"><div class="w ab3">
-<div class="abt"><h2 data-t="ab">Hakkımızda</h2><p class="lead" data-t="abp">AXUTEX, toptan satış, üretim hizmetleri ve iş kıyafetleri alanlarında faaliyet gösteren bir tekstil ve hazır giyim markasıdır.</p><p data-t="abp2">Tekstil sektöründe 2009'dan bu yana edindiğimiz üretim tecrübesini, 2026 yılında AXUTEX çatısı altında bir araya getirdik. Bugün Aydın'daki üretim merkezimizde, entegre konfeksiyon üretim anlayışıyla farklı sektörlerin, markaların ve işletmelerin tekstil ihtiyaçlarına yönelik çözümler sunuyoruz.</p><p data-t="abp3">Üretimi, ürünün ilk fikrinden son paketleme aşamasına kadar uzanan bütüncül bir süreç olarak ele alıyoruz. Kumaş araştırması ve seçiminden kalıp geliştirmeye, kesim ve dikimden baskı, nakış ve kalite kontrole kadar tüm aşamaları ürünün gereksinimleri doğrultusunda yönetiyoruz.</p><p data-t="abp4">Kendi ürün gruplarımızın yanı sıra markalara özel üretim, kurumsal tekstil ihtiyaçları ve iş kıyafetleri alanlarında faaliyet gösteriyoruz. Kumaş, model, renk, kalıp ve uygulama seçeneklerini müşterilerimizin ihtiyaçlarına göre şekillendiriyoruz.</p><p class="q" data-t="abp5">Üretim anlayışımızın temelini kalite, planlı çalışma, şeffaf iletişim ve uzun vadeli iş ortaklıkları oluşturuyor.</p><p data-t="abp6">AXUTEX olarak yurt içi ve uluslararası pazarlara yönelik üretim kabiliyetimizi geliştirmeyi, müşterilerimize sürdürülebilir ve güvenilir tekstil çözümleri sunmayı hedefliyoruz.</p></div>
-<div class="abg"><figure class="ph g1"><img src="images/hakkimizda.jpg" alt="AXUTEX – Hakkımızda" onerror="this.remove()"></figure><figure class="ph g2"><img src="images/hakkimizda-2.jpg" alt="AXUTEX – Hakkımızda" onerror="this.remove()"></figure><figure class="ph g3"><img src="images/hakkimizda-3.jpg" alt="AXUTEX – Hakkımızda" onerror="this.remove()"></figure></div>
+<section class="reach" id="avrupa"><div class="w reach-grid">
+<div><span class="eyebrow" data-t="re_e">ÜRETİMDEN SEVKİYATA</span><h2 data-t="re_h">Türkiye’den Avrupa’ya</h2><p data-t="re_p">Aydın’daki tesisimizde ürettiğimiz ürünleri Almanya başta olmak üzere Avrupa ülkelerine ulaştırıyoruz.</p></div>
+<div class="reach-map" role="img" aria-label="Aydın’daki tesisten Almanya ve Avrupa ülkelerine sevkiyat rotaları"><img src="images/avrupa-harita.svg" alt="" width="1000" height="640" loading="lazy"><svg viewBox="0 0 1000 640" aria-hidden="true"><defs><marker id="ra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1L9,5L1,9" fill="none" stroke="#7ff0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g><path class="rt-base de" d="M688.7,567.1Q610.8,376.0 443.2,255.5" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q610.8,376.0 443.2,255.5" pathLength="1000" style="--d:0.00s"/><path class="rt-base de" d="M688.7,567.1Q576.5,370.5 398.9,230.0" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q576.5,370.5 398.9,230.0" pathLength="1000" style="--d:0.50s"/><path class="rt-base de" d="M688.7,567.1Q525.0,492.5 413.0,351.6" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q525.0,492.5 413.0,351.6" pathLength="1000" style="--d:1.00s"/><path class="rt-base de" d="M688.7,567.1Q509.2,462.6 374.3,304.7" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q509.2,462.6 374.3,304.7" pathLength="1000" style="--d:1.50s"/><path class="rt-base de" d="M688.7,567.1Q497.6,452.5 352.1,283.8" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q497.6,452.5 352.1,283.8" pathLength="1000" style="--d:2.00s"/><path class="rt-base" d="M688.7,567.1Q491.2,427.2 328.1,248.5" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q491.2,427.2 328.1,248.5" pathLength="1000" style="--d:2.50s"/><path class="rt-base" d="M688.7,567.1Q464.8,472.6 315.5,280.9" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q464.8,472.6 315.5,280.9" pathLength="1000" style="--d:3.00s"/><path class="rt-base" d="M688.7,567.1Q422.2,546.2 280.0,319.8" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q422.2,546.2 280.0,319.8" pathLength="1000" style="--d:3.50s"/><path class="rt-base" d="M688.7,567.1Q595.3,451.0 484.0,351.9" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q595.3,451.0 484.0,351.9" pathLength="1000" style="--d:4.00s"/><path class="rt-base" d="M688.7,567.1Q480.3,541.5 366.4,365.1" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q480.3,541.5 366.4,365.1" pathLength="1000" style="--d:4.50s"/><path class="rt-base" d="M688.7,567.1Q740.9,356.7 546.8,260.3" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q740.9,356.7 546.8,260.3" pathLength="1000" style="--d:5.00s"/><path class="rt-base" d="M688.7,567.1Q651.5,316.5 435.2,184.6" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q651.5,316.5 435.2,184.6" pathLength="1000" style="--d:5.50s"/><path class="rt-base" d="M688.7,567.1Q422.2,481.1 256.7,255.2" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q422.2,481.1 256.7,255.2" pathLength="1000" style="--d:0.40s"/><path class="rt-base" d="M688.7,567.1Q476.9,594.6 372.4,408.3" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q476.9,594.6 372.4,408.3" pathLength="1000" style="--d:0.90s"/><path class="rt-base" d="M688.7,567.1Q589.8,422.8 455.9,310.2" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q589.8,422.8 455.9,310.2" pathLength="1000" style="--d:1.40s"/><path class="rt-base" d="M688.7,567.1Q808.1,249.7 502.4,103.0" marker-end="url(#ra)"/><path class="rt-glow" d="M688.7,567.1Q808.1,249.7 502.4,103.0" pathLength="1000" style="--d:1.90s"/></g><g><circle class="rt-city" cx="443.2" cy="255.5" r="4.5" style="--d:0.00s"/><circle class="rt-city" cx="398.9" cy="230.0" r="4.5" style="--d:0.50s"/><circle class="rt-city" cx="413.0" cy="351.6" r="4.5" style="--d:1.00s"/><circle class="rt-city" cx="374.3" cy="304.7" r="4.5" style="--d:1.50s"/><circle class="rt-city" cx="352.1" cy="283.8" r="4.5" style="--d:2.00s"/><circle class="rt-city" cx="328.1" cy="248.5" r="3.5" style="--d:2.50s"/><circle class="rt-city" cx="315.5" cy="280.9" r="3.5" style="--d:3.00s"/><circle class="rt-city" cx="280.0" cy="319.8" r="3.5" style="--d:3.50s"/><circle class="rt-city" cx="484.0" cy="351.9" r="3.5" style="--d:4.00s"/><circle class="rt-city" cx="366.4" cy="365.1" r="3.5" style="--d:4.50s"/><circle class="rt-city" cx="546.8" cy="260.3" r="3.5" style="--d:5.00s"/><circle class="rt-city" cx="435.2" cy="184.6" r="3.5" style="--d:5.50s"/><circle class="rt-city" cx="256.7" cy="255.2" r="3.5" style="--d:0.40s"/><circle class="rt-city" cx="372.4" cy="408.3" r="3.5" style="--d:0.90s"/><circle class="rt-city" cx="455.9" cy="310.2" r="3.5" style="--d:1.40s"/><circle class="rt-city" cx="502.4" cy="103.0" r="3.5" style="--d:1.90s"/></g><circle class="rt-ring" cx="688.7" cy="567.1" r="7"/><circle class="rt-origin" cx="688.7" cy="567.1" r="6"/><g><text class="rt-label minor" x="318.1" y="240.5" text-anchor="end">Hollanda</text><text class="rt-label minor" x="305.5" y="292.9" text-anchor="end">Belçika</text><text class="rt-label minor" x="270.0" y="335.8" text-anchor="end">Fransa</text><text class="rt-label minor" x="494.0" y="365.9" text-anchor="start">Avusturya</text><text class="rt-label minor" x="356.4" y="381.1" text-anchor="end">İsviçre</text><text class="rt-label minor" x="556.8" y="254.3" text-anchor="start">Polonya</text><text class="rt-label minor" x="444.2" y="178.6" text-anchor="start">Danimarka</text><text class="rt-label minor" x="246.7" y="249.2" text-anchor="end">Birleşik Krallık</text><text class="rt-label minor" x="362.4" y="424.3" text-anchor="end">İtalya</text><text class="rt-label minor" x="465.9" y="326.2" text-anchor="start">Çekya</text><text class="rt-label minor" x="511.4" y="99.0" text-anchor="start">İsveç</text><text class="rt-label big" x="395.1" y="288.5" text-anchor="middle">Almanya</text><text class="rt-label org" x="688.7" y="597.1" text-anchor="middle">Aydın</text></g></svg></div>
 </div></section>
 
+<section id="kesfet"><div class="w">
+<h2 data-t="xh">Ne arıyorsunuz?</h2><div class="xgrid">
+<a class="xcard" href="urunler.html"><img loading="lazy" src="images/urun-1.jpg" alt=""><div class="tx"><h3 data-t="n5">Ürünlerimiz</h3><p data-t="x1p">Sweatshirt, tişört, bluz, pijama ve takımlar; stoktan hemen teslim ürünler.</p><span class="more">→ <span data-t="xm">İncele</span></span></div></a>
+<a class="xcard" href="is-elbiseleri.html"><img loading="lazy" src="images/urun-5.jpg" alt=""><div class="tx"><h3 data-t="nw">İş Elbiseleri</h3><p data-t="x2p">Kurumlara ve özel işletmelere iş elbiseleri: hazır koleksiyon ve firmanıza özel üretim.</p><span class="more">→ <span data-t="xm">İncele</span></span></div></a>
+</div></div></section>
+<section class="ctaband"><div class="w"><div><h2 data-t="cb_h">Projenizi konuşalım</h2><p data-t="cb_p">Modelinizi, adedinizi ve istediğiniz tarihi yazın; size dönüş yapalım.</p></div><a class="btn" href="iletisim.html" data-t="cta">Teklif alın</a></div></section>
 
-<section id="sss" class="alt"><div class="w">
-<h2 data-t="fq">Sık sorulan sorular</h2>
-<details><summary data-t="q1">Teklif almak için ne göndermem gerekir?</summary><p data-t="a1">Modelinizin görselini ya da tech pack’ini, istediğiniz kumaşı ve yaklaşık adedinizi iletmeniz yeterlidir. Eksik bilgiler için size döneriz.</p></details>
-<details><summary data-t="q2">Kendi tasarımımla üretim yaptırabilir miyim?</summary><p data-t="a2">Evet. Tasarımınıza, referans ürüne ya da ölçü tablonuza göre üretim yapıyoruz.</p></details>
-<details><summary data-t="q3">Numune hazırlıyor musunuz?</summary><p data-t="a3">Evet. Seri üretimden önce numuneyi hazırlar, onayınızı alarak ilerleriz.</p></details>
-<details><summary data-t="q4">Markamı sıfırdan kurmama yardım eder misiniz?</summary><p data-t="a4">Evet. Model, etiket, numune ve ilk koleksiyon süreçlerinde yanınızdayız.</p></details>
-<details><summary data-t="q5">Küçük adetle üretim yapıyor musunuz?</summary><p data-t="a5">Evet. Küçük adetler de üretiyoruz; aylık üretim kapasitemiz 20.000 adettir.</p></details>
-</div></section>
-
-<section id="iletisim"><div class="w contact">
-<div>
-<h2 data-t="ct">Teklif ve iletişim</h2><p class="lead" data-t="ctp">Modelinizi ve adedinizi yazın, size dönüş yapalım.</p>
-<address>
-<p><b data-t="ad">Adres</b><br>Ortaklar Mah. 1424. Sokak No: 38 D<br>09330 Germencik / Aydın, Türkiye</p>
-<p><b data-t="em">E-posta</b><br><a href="mailto:info@axutex.com">info@axutex.com</a></p>
-<p><b data-t="ph">Telefon</b><br><a href="tel:+905367040944">0536 704 09 44</a> <span data-t="ptr">(Türkiye)</span><br><a href="tel:+491776066511">+49 177 6066511</a> <span data-t="pde">(Almanya irtibat)</span></p>
-<p><b>WhatsApp</b><br><a class="walink" href="https://wa.me/905367040944" target="_blank" rel="noopener">0536 704 09 44</a></p>
-</address>
-</div>
-<form id="f">
-<div><label for="a" data-t="fn">Adınız</label><input id="a" required autocomplete="name"></div>
-<div><label for="d" data-t="fc">Firma (isteğe bağlı)</label><input id="d" autocomplete="organization"></div>
-<div><label for="b" data-t="fe">E-posta adresiniz (isteğe bağlı)</label><input id="b" type="email" autocomplete="email"></div>
-<div><label for="c" data-t="fm">Mesajınız</label><textarea id="c" required></textarea></div>
-<div class="fb"><button class="btn" type="submit" id="sm" data-t="fs2">E-posta ile gönder</button><button class="btn alt2" type="submit" id="sw" data-t="fs">WhatsApp ile gönder</button></div>
-<p class="fh" data-t="fh">Mesajınız e-posta programınızda veya WhatsApp’ta hazır açılır, göndermeniz yeterli.</p>
-</form>
-</div></section>
 </main>
-<footer><div class="w">© 2026 AXUTEX · Aydın, Türkiye · <a href="impressum.html" data-t="lg">Yasal bilgiler ve gizlilik</a></div></footer>
-<a class="callb" href="tel:+905367040944" aria-label="Ara"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#fff" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></a>
-<a class="wa walink" href="https://wa.me/905367040944" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-t="wa">WhatsApp ile yazın</span></a>
-
-<script>
-var T={
-tr:{a5:"Evet. Küçük adetler de üretiyoruz; aylık üretim kapasitemiz 20.000 adettir.",q5:"Küçük adetle üretim yapıyor musunuz?",f4:"irtibat kişisi",f4n:"Almanya",f3:"de üretilir",f3n:"Küçük adetler",f2:"aylık üretim kapasitesi",f2n:"20.000 adet",f1:"tekstil üretiminde",f1n:"2009'dan beri",lg:"Yasal bilgiler ve gizlilik",ms:"Teklif talebi",fc:"Firma (isteğe bağlı)",fs2:"E-posta ile gönder",n1:"Hizmetler",n2:"Süreç",n3:"Marka",n4:"İletişim",
-h1:"Tekstilde Üretim Gücünüz.",
-h1p:"Üretim altyapımız ve sektörel deneyimimizle markalara özel üretim, toptan satış ve iş kıyafetleri alanlarında ihtiyacınıza uygun çözümler sunuyoruz.",
-cta:"Teklif alın",cta2:"Hizmetlerimiz",
-sv:"Hizmetlerimiz",svp:"Üretimin her aşaması tek ekipte toplanır; siparişiniz parçalara bölünmeden ilerler.",
-s1:"Ürün geliştirme",s1p:"Ürün analizi, kumaş araştırması ve seçimi, kalıp geliştirme ve numune hazırlığı.",
-s2:"Kesim",s2p:"Modele ve kumaşa uygun, fireyi azaltan hassas kesim.",
-s3:"Nakış ve baskı",s3p:"Logo ve desenleriniz için nakış ve baskı uygulamaları.",
-s4:"Dikim",s4p:"Deneyimli ekiple modelinize ve ölçü tablonuza uygun dikim.",
-s5:"Ütü ve paketleme",s5p:"Ürünleriniz katlanıp etiketlenir, sevkiyata hazır teslim edilir.",
-s6:"Marka geliştirme",s6p:"Model, etiket ve numuneden üretime, markanızın ilk koleksiyonunu birlikte çıkarırız.",
-pr:"Nasıl çalışıyoruz",prp:"Talepten teslimata, her adım sizinle onaylanır.",
-p1:"Talep",p1p:"Modelinizi, adedinizi ve istediğiniz tarihi bize iletin.",
-p2:"Numune",p2p:"Kalıp ve numune hazırlanır, siz kontrol edersiniz.",
-p3:"Onay",p3p:"Fiyat, ölçü ve detaylar yazılı olarak netleşir.",
-p4:"Üretim ve kontrol",p4p:"Kesimden paketlemeye üretim yapılır, ürünler kontrol edilir.",
-p5:"Teslimat",p5p:"Ürünler anlaşılan tarihte sevk edilir.",
-br:"Markanızı birlikte kuralım",brp:"Elinizde fikir varsa yeterli. Gerisini adım adım ilerletiriz.",
-b1:"Sıfırdan yeni marka: model, etiket ve ilk koleksiyon",b2:"Mevcut markalar için düzenli ve zamanında üretim",b3:"Nakış, etiket ve paketlemeyi markanıza göre hazırlama",
-ct:"Teklif ve iletişim",ctp:"Modelinizi ve adedinizi yazın, size dönüş yapalım.",
-ad:"Adres",em:"E-posta",ph:"Telefon",ptr:"(Türkiye)",pde:"(Almanya irtibat)",fn:"Adınız",fe:"E-posta adresiniz (isteğe bağlı)",fm:"Mesajınız",fs:"WhatsApp ile gönder",
-fh:"Mesajınız e-posta programınızda veya WhatsApp’ta hazır açılır, göndermeniz yeterli.",wg:"Merhaba, ben ",we:"E-posta: ",
-wa:"WhatsApp ile yazın",wat:"Merhaba, ürünleriniz hakkında bilgi almak istiyorum.",
-callt:"Hemen ara",
-n5:"Ürünler",n6:"Hakkımızda",n7:"Referanslar",
-pg:"Ürün gruplarımız",pgp:"Üretim yaptığımız başlıca ürün grupları. Listede olmayan bir ürün için de bize yazabilirsiniz.",
-g1:"Sweatshirt",gd1:"2 ve 3 iplik kumaşlardan, kapüşonlu modeller dahil sweatshirt koleksiyonları",g2:"Tişört",gd2:"Polo yaka ve sıfır yaka tişörtler",g3:"Bluz",gd3:"Farklı kesim ve kumaşlarda bluz modelleri",g4:"Pijama ve takımlar",gd4:"Pijama takımları ve şortlu takımlar",g5:"İş kıyafetleri",gd5:"Kurumlara ve özel işletmelere özel iş elbiseleri; logo, renk ve kumaş size göre",g6:"Özel üretim",gd6:"Kendi tasarımınız veya numuneniz için size özel üretim",
-kt:"Ürün kataloğu",ktp:"Ürün gruplarımızı ve üretim imkânlarımızı kataloğumuzda inceleyebilirsiniz.",ktb:"Kataloğu indir",
-sk:"Stoktan hazır ürünler",skp:"Aşağıdaki ürünler stoğumuzda sürekli bulunur ve satışa açıktır. Sipariş süresini beklemeden temin edebilirsiniz.",
-sk1:"Etiketsiz (no name) alın",sk1p:"Ürünleri markasız olarak alıp kendi satış kanallarınızda değerlendirin.",
-sk2:"Kendi etiketinizle alın",sk2p:"Ürünler için kendi etiketinizi bastırın ya da ekletin, markanıza özel hâliyle teslim alın.",
-sk3:"Stok bilgisi alın",sk4:"Stoktaki ürünlerimiz",
-t1:"Basic tişört",t2:"Sweatshirt",t3:"Polo yaka tişört",t4:"Kapüşonlu sweatshirt",
-ab:"Hakkımızda",abp:"AXUTEX, toptan satış, üretim hizmetleri ve iş kıyafetleri alanlarında faaliyet gösteren bir tekstil ve hazır giyim markasıdır.",
-abp2:"Tekstil sektöründe 2009'dan bu yana edindiğimiz üretim tecrübesini, 2026 yılında AXUTEX çatısı altında bir araya getirdik. Bugün Aydın'daki üretim merkezimizde, entegre konfeksiyon üretim anlayışıyla farklı sektörlerin, markaların ve işletmelerin tekstil ihtiyaçlarına yönelik çözümler sunuyoruz.",
-abp3:"Üretimi, ürünün ilk fikrinden son paketleme aşamasına kadar uzanan bütüncül bir süreç olarak ele alıyoruz. Kumaş araştırması ve seçiminden kalıp geliştirmeye, kesim ve dikimden baskı, nakış ve kalite kontrole kadar tüm aşamaları ürünün gereksinimleri doğrultusunda yönetiyoruz.",
-abp4:"Kendi ürün gruplarımızın yanı sıra markalara özel üretim, kurumsal tekstil ihtiyaçları ve iş kıyafetleri alanlarında faaliyet gösteriyoruz. Kumaş, model, renk, kalıp ve uygulama seçeneklerini müşterilerimizin ihtiyaçlarına göre şekillendiriyoruz.",
-abp5:"Üretim anlayışımızın temelini kalite, planlı çalışma, şeffaf iletişim ve uzun vadeli iş ortaklıkları oluşturuyor.",
-abp6:"AXUTEX olarak yurt içi ve uluslararası pazarlara yönelik üretim kabiliyetimizi geliştirmeyi, müşterilerimize sürdürülebilir ve güvenilir tekstil çözümleri sunmayı hedefliyoruz.",
-v1:"Kalite",v2:"Planlı çalışma",v3:"Şeffaf iletişim",v4:"Uzun vadeli iş ortaklıkları",
-rf:"Referanslarımız",rfp:"Birlikte çalıştığımız firmalar ve markalar.",
-fq:"Sık sorulan sorular",
-q1:"Teklif almak için ne göndermem gerekir?",a1:"Modelinizin görselini ya da tech pack’ini, istediğiniz kumaşı ve yaklaşık adedinizi iletmeniz yeterlidir. Eksik bilgiler için size döneriz.",
-q2:"Kendi tasarımımla üretim yaptırabilir miyim?",a2:"Evet. Tasarımınıza, referans ürüne ya da ölçü tablonuza göre üretim yapıyoruz.",
-q3:"Numune hazırlıyor musunuz?",a3:"Evet. Seri üretimden önce numuneyi hazırlar, onayınızı alarak ilerleriz.",
-q4:"Markamı sıfırdan kurmama yardım eder misiniz?",a4:"Evet. Model, etiket, numune ve ilk koleksiyon süreçlerinde yanınızdayız."},
-en:{a5:"Yes. We also produce small quantities; our monthly production capacity is 20,000 pieces.",q5:"Do you produce small quantities?",f4:"local contact person",f4n:"Germany",f3:"welcome",f3n:"Small quantities",f2:"monthly production capacity",f2n:"20,000 pieces",f1:"in textile production",f1n:"Since 2009",lg:"Legal notice & privacy",ms:"Quote request",fc:"Company (optional)",fs2:"Send by email",n1:"Services",n2:"Process",n3:"Brand",n4:"Contact",
-h1:"Your clothing manufacturer in Türkiye.",
-h1p:"Private label and contract manufacturing for brands, wholesale and workwear – from our own production in Aydın, Türkiye, with short routes to Europe.",
-cta:"Request a quote",cta2:"Our services",
-sv:"Our services",svp:"Full-service production: every step from development to packing sits with one team, so your order runs without hand-offs.",
-s1:"Product development",s1p:"Product analysis, fabric research and selection, pattern development and sample preparation.",
-s2:"Cutting",s2p:"Precise cutting suited to the model and fabric, keeping waste low.",
-s3:"Embroidery and printing",s3p:"Embroidery and print applications for your logos and designs.",
-s4:"Sewing",s4p:"An experienced team sewing to your model and size chart.",
-s5:"Pressing and packing",s5p:"Garments are folded, labelled and handed over ready for shipment.",
-s6:"Brand development",s6p:"From model, label and sample to production, we create your first collection together.",
-pr:"How we work",prp:"From request to delivery, every step is confirmed with you.",
-p1:"Request",p1p:"Send us your model, quantity and the date you need it.",
-p2:"Sample",p2p:"We prepare the pattern and sample for your review.",
-p3:"Approval",p3p:"Price, measurements and details are agreed in writing.",
-p4:"Production and checks",p4p:"Production runs from cutting to packing, with quality checks.",
-p5:"Delivery",p5p:"Goods ship on the agreed date.",
-br:"Let’s build your brand together",brp:"An idea is enough to start. We take the rest step by step.",
-b1:"A new brand from scratch: model, label and first collection",b2:"Private label and contract manufacturing for existing brands",b3:"Embroidery, labels and packaging prepared to your brand",
-ct:"Quote and contact",ctp:"Tell us about your model and quantity, and we will get back to you.",
-ad:"Address",em:"Email",ph:"Phone",ptr:"(Turkey)",pde:"(contact in Germany)",fn:"Your name",fe:"Your email (optional)",fm:"Your message",fs:"Send via WhatsApp",
-fh:"Your message opens ready in your email app or WhatsApp – just press send.",wg:"Hello, my name is ",we:"Email: ",
-wa:"Message us on WhatsApp",wat:"Hello, I would like to get information about your products.",
-callt:"Call us",
-n5:"Products",n6:"About",n7:"References",
-pg:"Product groups",pgp:"The main product groups we manufacture. If yours is not listed, write to us anyway.",
-g1:"Sweatshirts",gd1:"Sweatshirt collections in 2-thread and 3-thread fabrics, hooded styles included",g2:"T-shirts",gd2:"Polo-collar and crew-neck T-shirts",g3:"Blouses",gd3:"Blouses in various cuts and fabrics",g4:"Pyjamas and sets",gd4:"Pyjama sets and shorts sets",g5:"Workwear",gd5:"Custom workwear for public institutions and private businesses; logo, colour and fabric to your needs",g6:"Custom production",gd6:"Made to measure for your own design or sample",
-kt:"Product catalogue",ktp:"See our product groups and production capabilities in our catalogue.",ktb:"Download catalogue",
-sk:"Ready-to-ship stock",skp:"The products below are always in stock and available to buy. You can source them without waiting for a production run.",
-sk1:"Buy unlabelled (no name)",sk1p:"Take the products without any brand and sell them through your own channels.",
-sk2:"Buy with your own label",sk2p:"Have your own label printed or attached to these products and receive them ready under your brand.",
-sk3:"Ask about stock",sk4:"Products in stock",
-t1:"Basic T-shirt",t2:"Sweatshirt",t3:"Polo shirt",t4:"Hooded sweatshirt",
-ab:"About us",abp:"AXUTEX is a textile and clothing manufacturer operating in wholesale, production services and workwear.",
-abp2:"We brought the production experience we have gained in the textile industry since 2009 together under the AXUTEX name in 2026. Today, at our production center in Aydın, we offer solutions for the textile needs of different sectors, brands and businesses, built on an integrated garment manufacturing approach.",
-abp3:"We treat production as one continuous process, from the first idea of a product to the final packing stage. From fabric research and selection to pattern development, from cutting and sewing to printing, embroidery and quality control, we manage every stage according to the requirements of the product.",
-abp4:"Alongside our own product groups, we work in private-label production for brands, corporate textiles and workwear. We shape fabric, model, color, pattern and finishing options around our customers’ needs.",
-abp5:"Quality, planned work, transparent communication and long-term partnerships form the foundation of how we produce.",
-abp6:"As AXUTEX, we aim to grow our production capability for domestic and international markets and to offer our customers sustainable and reliable textile solutions.",
-v1:"Quality",v2:"Planned work",v3:"Transparent communication",v4:"Long-term partnerships",
-rf:"References",rfp:"Companies and brands we work with.",
-fq:"Frequently asked questions",
-q1:"What do I need to send to get a quote?",a1:"An image of your model or a tech pack, the fabric you want and an approximate quantity are enough. We will come back to you for anything missing.",
-q2:"Can I have my own design produced?",a2:"Yes. We produce from your design, a reference garment or your size chart.",
-q3:"Do you prepare samples?",a3:"Yes. We prepare a sample before series production and proceed once you approve it.",
-q4:"Can you help me start a brand from scratch?",a4:"Yes. We support you through model, label, sample and first collection."},
-de:{a5:"Ja. Wir fertigen auch kleine Stückzahlen; unsere Produktionskapazität liegt bei 20.000 Teilen pro Monat.",q5:"Fertigen Sie auch kleine Stückzahlen?",f4:"Ansprechpartner vor Ort",f4n:"Deutschland",f3:"möglich",f3n:"Kleine Stückzahlen",f2:"Produktionskapazität pro Monat",f2n:"20.000 Teile",f1:"in der Textilproduktion",f1n:"Seit 2009",lg:"Impressum · Datenschutz",ms:"Angebotsanfrage",fc:"Firma (optional)",fs2:"Per E-Mail senden",n1:"Leistungen",n2:"Ablauf",n3:"Marke",n4:"Kontakt",
-h1:"Ihr Bekleidungshersteller in der Türkei.",
-h1p:"Private Label und Lohnfertigung für Marken, Großhandel und Arbeitskleidung – aus eigener Produktion in Aydın, Türkei, mit kurzen Wegen nach Europa.",
-cta:"Angebot anfragen",cta2:"Unsere Leistungen",
-sv:"Unsere Leistungen",svp:"Full-Service-Produktion: Alle Schritte von der Entwicklung bis zur Verpackung liegen in einem Team, Ihr Auftrag läuft ohne Unterbrechungen durch.",
-s1:"Produktentwicklung",s1p:"Produktanalyse, Stoffrecherche und -auswahl, Schnittentwicklung und Musterherstellung.",
-s2:"Zuschnitt",s2p:"Präziser Zuschnitt passend zu Modell und Stoff, mit geringem Verschnitt.",
-s3:"Stickerei und Druck",s3p:"Stickerei- und Druckanwendungen für Ihre Logos und Motive.",
-s4:"Nähen",s4p:"Ein erfahrenes Team näht nach Ihrem Modell und Ihrer Größentabelle.",
-s5:"Bügeln und Verpacken",s5p:"Die Ware wird gefaltet, etikettiert und versandfertig übergeben.",
-s6:"Markenentwicklung",s6p:"Von Modell, Etikett und Muster bis zur Produktion entwickeln wir Ihre erste Kollektion gemeinsam.",
-pr:"So arbeiten wir",prp:"Von der Anfrage bis zur Lieferung wird jeder Schritt mit Ihnen abgestimmt.",
-p1:"Anfrage",p1p:"Senden Sie uns Modell, Stückzahl und Wunschtermin.",
-p2:"Bemusterung",p2p:"Wir erstellen Schnitt und Muster zur Prüfung.",
-p3:"Freigabe",p3p:"Preis, Maße und Details werden schriftlich festgelegt.",
-p4:"Fertigung und Kontrolle",p4p:"Die Fertigung läuft vom Zuschnitt bis zur Verpackung, mit Qualitätskontrolle.",
-p5:"Lieferung",p5p:"Die Ware wird zum vereinbarten Termin versendet.",
-br:"Wir bauen Ihre Marke gemeinsam auf",brp:"Eine Idee genügt. Den Rest gehen wir Schritt für Schritt an.",
-b1:"Neue Marke von Grund auf: Modell, Etikett und erste Kollektion",b2:"Private-Label- und Lohnfertigung für bestehende Marken",b3:"Stickerei, Etiketten und Verpackung nach Ihrer Marke",
-ct:"Angebot und Kontakt",ctp:"Schreiben Sie uns Modell und Stückzahl, wir melden uns bei Ihnen.",
-ad:"Adresse",em:"E-Mail",ph:"Telefon",ptr:"(Türkei)",pde:"(Ansprechpartner in Deutschland)",fn:"Ihr Name",fe:"Ihre E-Mail (optional)",fm:"Ihre Nachricht",fs:"Per WhatsApp senden",
-fh:"Ihre Nachricht öffnet sich fertig in Ihrem E-Mail-Programm oder in WhatsApp – Sie müssen sie nur absenden.",wg:"Guten Tag, mein Name ist ",we:"E-Mail: ",
-wa:"Schreiben Sie uns per WhatsApp",wat:"Guten Tag, ich möchte mich über Ihre Produkte informieren.",
-callt:"Jetzt anrufen",
-n5:"Produkte",n6:"Über uns",n7:"Referenzen",
-pg:"Produktgruppen",pgp:"Die wichtigsten Produktgruppen, die wir fertigen. Fehlt Ihr Produkt, schreiben Sie uns trotzdem.",
-g1:"Sweatshirts",gd1:"Sweatshirt-Kollektionen aus 2-Faden- und 3-Faden-Stoffen, auch mit Kapuze",g2:"T-Shirts",gd2:"T-Shirts mit Polokragen und Rundhalsausschnitt",g3:"Blusen",gd3:"Blusen in verschiedenen Schnitten und Stoffen",g4:"Schlafanzüge und Sets",gd4:"Schlafanzug-Sets und Sets mit Shorts",g5:"Arbeitskleidung",gd5:"Individuelle Arbeitskleidung für Institutionen und Unternehmen – Logo, Farbe und Stoff nach Ihren Vorgaben",g6:"Sonderanfertigung",gd6:"Individuelle Fertigung nach Ihrem Entwurf oder Muster",
-kt:"Produktkatalog",ktp:"Unsere Produktgruppen und Fertigungsmöglichkeiten finden Sie in unserem Katalog.",ktb:"Katalog herunterladen",
-sk:"Ab Lager lieferbar",skp:"Die folgenden Produkte haben wir laufend auf Lager und können sie direkt liefern. Sie müssen keine Produktionszeit abwarten.",
-sk1:"Ohne Label (No Name) kaufen",sk1p:"Sie erhalten die Ware ohne Marke und verkaufen sie über Ihre eigenen Kanäle.",
-sk2:"Mit Ihrem eigenen Label kaufen",sk2p:"Wir drucken oder bringen Ihr eigenes Label an und liefern die Ware fertig unter Ihrer Marke.",
-sk3:"Lagerbestand anfragen",sk4:"Produkte auf Lager",
-t1:"Basic-T-Shirt",t2:"Sweatshirt",t3:"Poloshirt",t4:"Kapuzensweatshirt",
-ab:"Über uns",abp:"AXUTEX ist ein Textil- und Bekleidungshersteller, der in den Bereichen Großhandel, Fertigungsdienstleistungen und Arbeitskleidung tätig ist.",
-abp2:"Unsere seit 2009 gesammelte Produktionserfahrung in der Textilbranche haben wir 2026 unter dem Dach von AXUTEX zusammengeführt. Heute bieten wir in unserem Produktionszentrum in Aydın mit einem integrierten Konfektionsansatz Lösungen für die Textilbedürfnisse verschiedener Branchen, Marken und Unternehmen.",
-abp3:"Wir verstehen Produktion als ganzheitlichen Prozess, der von der ersten Produktidee bis zur letzten Verpackung reicht. Von der Stoffrecherche und -auswahl über die Schnittentwicklung, vom Zuschnitt und Nähen bis zu Druck, Stickerei und Qualitätskontrolle steuern wir alle Stufen nach den Anforderungen des Produkts.",
-abp4:"Neben unseren eigenen Produktgruppen sind wir in der Fertigung für Marken, bei Unternehmenstextilien und bei Arbeitskleidung tätig. Stoff, Modell, Farbe, Schnitt und Veredelung richten wir nach den Bedürfnissen unserer Kunden aus.",
-abp5:"Qualität, planvolles Arbeiten, transparente Kommunikation und langfristige Partnerschaften bilden die Grundlage unserer Produktion.",
-abp6:"Als AXUTEX möchten wir unsere Produktionsfähigkeit für den In- und Auslandsmarkt weiterentwickeln und unseren Kunden nachhaltige und zuverlässige Textillösungen bieten.",
-v1:"Qualität",v2:"Planvolles Arbeiten",v3:"Transparente Kommunikation",v4:"Langfristige Partnerschaften",
-rf:"Referenzen",rfp:"Unternehmen und Marken, mit denen wir zusammenarbeiten.",
-fq:"Häufige Fragen",
-q1:"Was muss ich für ein Angebot senden?",a1:"Ein Bild Ihres Modells oder ein Tech Pack, der gewünschte Stoff und eine ungefähre Stückzahl genügen. Bei fehlenden Angaben melden wir uns.",
-q2:"Kann ich nach meinem eigenen Entwurf fertigen lassen?",a2:"Ja. Wir fertigen nach Ihrem Entwurf, einem Referenzmodell oder Ihrer Größentabelle.",
-q3:"Erstellen Sie Muster?",a3:"Ja. Vor der Serienfertigung erstellen wir ein Muster und fahren nach Ihrer Freigabe fort.",
-q4:"Helfen Sie mir, eine Marke von Grund auf aufzubauen?",a4:"Ja. Wir begleiten Sie bei Modell, Etikett, Muster und erster Kollektion."}
-};
-var cur="tr";
-function setL(l){
- cur=l;document.documentElement.lang=l;
- document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=T[l][e.getAttribute("data-t")]});
- document.querySelectorAll(".lang a").forEach(function(b){b.classList.toggle("on",b.dataset.l===l)});
- (function(m,w){var t=l==="tr";m.className=t?"btn alt2":"btn";w.className=t?"btn":"btn alt2";m.style.order=t?2:1;w.style.order=t?1:2})(document.getElementById("sm"),document.getElementById("sw"));
- (function(c){c.href="tel:"+(l==="de"?"+491776066511":"+905367040944");c.setAttribute("aria-label",T[l].callt)})(document.querySelector(".callb"));
- document.querySelectorAll(".walink").forEach(function(a){a.href="https://wa.me/905367040944?text="+encodeURIComponent(T[l].wat)});
- try{localStorage.setItem("axl",l)}catch(x){}
-}
-document.querySelectorAll(".lang a").forEach(function(b){b.onclick=function(){try{localStorage.setItem("axl",b.dataset.l)}catch(x){}}});
-setL("tr");
-var via="m";document.getElementById("sm").onclick=function(){via="m"};document.getElementById("sw").onclick=function(){via="w"};
-document.getElementById("f").onsubmit=function(e){
- e.preventDefault();
- var n=document.getElementById("a").value.trim(),m=document.getElementById("b").value.trim(),t=document.getElementById("c").value.trim(),co=document.getElementById("d").value.trim();
- var msg=T[cur].wg+n+(co?" ("+co+")":"")+".\n"+t+(m?"\n"+T[cur].we+m:"");
- if(via==="m"){location.href="mailto:info@axutex.com?subject="+encodeURIComponent(T[cur].ms+(co?" – "+co:""))+"&body="+encodeURIComponent(msg);return}
- var u="https://wa.me/905367040944?text="+encodeURIComponent(msg);
- var w=null;try{w=window.open(u,"_blank")}catch(x){}
- if(!w)location.href=u;
-};
-
-(function(){var h=document.querySelector("header"),b=document.getElementById("bg");
-function c(){h.classList.remove("open");b.setAttribute("aria-expanded","false")}
-b.onclick=function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false")};
-document.querySelectorAll("#mm a").forEach(function(a){a.addEventListener("click",c)});
-window.addEventListener("resize",function(){if(innerWidth>760)c()})})();
-</script>
+<footer><div class="w">
+<div class="fgrid">
+<div class="fbrand"><img src="images/logo.png" alt="AXUTEX" width="203" height="38" loading="lazy"><p data-t="fd">Türkiye’de tekstil üreticisi: markalara özel üretim, iş elbiseleri ve stok ürünler.</p></div>
+<div><h4 data-t="fpg">Sayfalar</h4><ul><li><a href="./">Ana Sayfa</a></li><li><a href="urunler.html">Ürünlerimiz</a></li><li><a href="is-elbiseleri.html">İş Elbiseleri</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+<div><h4 data-t="n4">İletişim</h4><ul>
+<li>Ortaklar Mah. 1424. Sokak No: 38 D<br>09330 Germencik / Aydın, Türkiye</li>
+<li><a href="mailto:info@axutex.com">info@axutex.com</a></li>
+<li><a href="tel:+905367040944">+90 536 704 09 44</a> <span data-t="ptr">(Türkiye)</span></li>
+<li><a href="tel:+491776066511">+49 177 6066511</a> <span data-t="pde">(Almanya irtibat)</span></li>
+</ul></div>
+</div>
+<div class="fbot"><span>© 2026 AXUTEX · Aydın, Türkiye</span><a href="impressum.html" data-t="lg">Yasal bilgiler ve gizlilik</a></div>
+</div></footer>
+<a class="callb" href="tel:+905367040944" aria-label="Hemen ara"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#fff" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></a>
+<a class="wa walink" href="https://wa.me/905367040944?text=Merhaba%2C%20%C3%BCr%C3%BCnleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-t="wa">WhatsApp ile yazın</span></a>
+<script>var AX={"wg": "Merhaba, ben ", "we": "E-posta: ", "ms": "Teklif talebi", "wq": "Merhaba, şu ürün için teklif almak istiyorum: "};</script>
+<script src="js/site.js?v=202612111828"></script>
 </body>
 </html>

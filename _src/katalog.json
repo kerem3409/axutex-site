@@ -1,0 +1,674 @@
+{
+ "cats": [
+  {
+   "id": "polo-tisort",
+   "tr": "Polo ve Tişört",
+   "en": "Polos & T-shirts",
+   "de": "Polos & T-Shirts",
+   "no": 1
+  },
+  {
+   "id": "polar",
+   "tr": "Polar",
+   "en": "Fleece",
+   "de": "Fleece",
+   "no": 2
+  },
+  {
+   "id": "yelek",
+   "tr": "Yelekler",
+   "en": "Vests",
+   "de": "Westen",
+   "no": 3
+  },
+  {
+   "id": "softshell",
+   "tr": "Softshell",
+   "en": "Softshell",
+   "de": "Softshell",
+   "no": 4
+  },
+  {
+   "id": "is-guvenligi",
+   "tr": "İş Güvenliği ve Saha",
+   "en": "Safety & Field",
+   "de": "Warnschutz & Baustelle",
+   "no": 5
+  }
+ ],
+ "items": [
+  {
+   "code": "AXU-101",
+   "cat": "polo-tisort",
+   "name": {
+    "tr": "Pike Polo Yaka Tişört",
+    "en": "Piqué Polo Shirt",
+    "de": "Piqué-Poloshirt"
+   },
+   "desc": {
+    "tr": "Pike kumaş, düğmeli polo yaka. Salon, kasa, mağaza ve ofis ekipleri için; logo göğüse nakışla işlenir.",
+    "en": "Piqué fabric, buttoned polo collar. For floor, checkout, retail and office teams; logo embroidered on the chest.",
+    "de": "Piqué-Stoff, Polokragen mit Knopfleiste. Für Verkaufs-, Kassen-, Laden- und Büroteams; Logo auf der Brust gestickt."
+   },
+   "fabric": {
+    "tr": "Pike",
+    "en": "Piqué",
+    "de": "Piqué"
+   },
+   "size": {
+    "tr": "S – 3XL · geniş ve rahat kalıp",
+    "en": "S – 3XL · relaxed, comfortable fit",
+    "de": "S – 3XL · weite, bequeme Passform"
+   },
+   "colors": [
+    {
+     "tr": "Saks mavisi",
+     "en": "Royal blue",
+     "de": "Royalblau",
+     "hex": "#1f45b8",
+     "img": "polo-saks"
+    },
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "polo-siyah"
+    },
+    {
+     "tr": "Beyaz",
+     "en": "White",
+     "de": "Weiß",
+     "hex": "#f4f4f2",
+     "img": "polo-beyaz"
+    },
+    {
+     "tr": "Lacivert",
+     "en": "Navy",
+     "de": "Marineblau",
+     "hex": "#1f2c4d",
+     "img": "polo-lacivert"
+    },
+    {
+     "tr": "Gri",
+     "en": "Grey",
+     "de": "Grau",
+     "hex": "#b3b3b3",
+     "img": "polo-gri"
+    },
+    {
+     "tr": "Antrasit",
+     "en": "Anthracite",
+     "de": "Anthrazit",
+     "hex": "#45474b",
+     "img": "polo-antrasit"
+    },
+    {
+     "tr": "Kırmızı",
+     "en": "Red",
+     "de": "Rot",
+     "hex": "#c8102e",
+     "img": "polo-kirmizi"
+    },
+    {
+     "tr": "Bordo",
+     "en": "Burgundy",
+     "de": "Bordeaux",
+     "hex": "#7a1526",
+     "img": "polo-bordo"
+    },
+    {
+     "tr": "Bebe mavisi",
+     "en": "Baby blue",
+     "de": "Babyblau",
+     "hex": "#a9d2ef",
+     "img": "polo-bebe"
+    },
+    {
+     "tr": "Haki",
+     "en": "Khaki",
+     "de": "Khaki",
+     "hex": "#6b7a4b",
+     "img": "polo-haki"
+    }
+   ]
+  },
+  {
+   "code": "AXU-102",
+   "cat": "polo-tisort",
+   "name": {
+    "tr": "Sıfır Yaka Tişört",
+    "en": "Crew Neck T-shirt",
+    "de": "T-Shirt mit Rundhals"
+   },
+   "desc": {
+    "tr": "Günlük ekip tişörtü. Mutfak, depo ve üretim hattı için; logo baskı veya nakışla.",
+    "en": "Everyday team T-shirt for kitchens, warehouses and production lines; logo printed or embroidered.",
+    "de": "Das T-Shirt für den Teamalltag in Küche, Lager und Produktion; Logo gedruckt oder gestickt."
+   },
+   "size": {
+    "tr": "S – 3XL · geniş ve rahat kalıp",
+    "en": "S – 3XL · relaxed, comfortable fit",
+    "de": "S – 3XL · weite, bequeme Passform"
+   },
+   "colors": [
+    {
+     "tr": "Gri",
+     "en": "Grey",
+     "de": "Grau",
+     "hex": "#b3b3b3",
+     "img": "sy-gri"
+    },
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "sy-siyah"
+    },
+    {
+     "tr": "Beyaz",
+     "en": "White",
+     "de": "Weiß",
+     "hex": "#f4f4f2",
+     "img": "sy-beyaz"
+    },
+    {
+     "tr": "Lacivert",
+     "en": "Navy",
+     "de": "Marineblau",
+     "hex": "#1f2c4d",
+     "img": "sy-lacivert"
+    },
+    {
+     "tr": "Antrasit",
+     "en": "Anthracite",
+     "de": "Anthrazit",
+     "hex": "#45474b",
+     "img": "sy-antrasit"
+    },
+    {
+     "tr": "Kırmızı",
+     "en": "Red",
+     "de": "Rot",
+     "hex": "#c8102e",
+     "img": "sy-kirmizi"
+    },
+    {
+     "tr": "Bordo",
+     "en": "Burgundy",
+     "de": "Bordeaux",
+     "hex": "#7a1526",
+     "img": "sy-bordo"
+    },
+    {
+     "tr": "Saks mavisi",
+     "en": "Royal blue",
+     "de": "Royalblau",
+     "hex": "#1f45b8",
+     "img": "sy-saks"
+    },
+    {
+     "tr": "Bebe mavisi",
+     "en": "Baby blue",
+     "de": "Babyblau",
+     "hex": "#a9d2ef",
+     "img": "sy-bebe"
+    },
+    {
+     "tr": "Haki",
+     "en": "Khaki",
+     "de": "Khaki",
+     "hex": "#6b7a4b",
+     "img": "sy-haki"
+    }
+   ]
+  },
+  {
+   "code": "AXU-201",
+   "cat": "polar",
+   "name": {
+    "tr": "Polar Mont",
+    "en": "Fleece Jacket",
+    "de": "Fleecejacke"
+   },
+   "desc": {
+    "tr": "Fermuarlı, cepli polar mont. Hafif 220 gr ve daha sıcak 280 gr seçenekleriyle.",
+    "en": "Full-zip fleece jacket with pockets, in a light 220 gsm or warmer 280 gsm option.",
+    "de": "Fleecejacke mit durchgehendem Reißverschluss und Taschen, leicht mit 220 g/m² oder wärmer mit 280 g/m²."
+   },
+   "fabric": {
+    "tr": "Polar, 220 veya 280 gr",
+    "en": "Fleece, 220 or 280 gsm",
+    "de": "Fleece, 220 oder 280 g/m²"
+   },
+   "colors": [
+    {
+     "tr": "Kırmızı, 220 gr",
+     "en": "Red, 220 gsm",
+     "de": "Rot, 220 g/m²",
+     "hex": "#c3202b",
+     "img": "ug-003"
+    },
+    {
+     "tr": "Siyah, 220 gr",
+     "en": "Black, 220 gsm",
+     "de": "Schwarz, 220 g/m²",
+     "hex": "#1b1b1b",
+     "img": "ug-005"
+    },
+    {
+     "tr": "Siyah, 280 gr",
+     "en": "Black, 280 gsm",
+     "de": "Schwarz, 280 g/m²",
+     "hex": "#2b2b2b",
+     "img": "ug-004"
+    }
+   ]
+  },
+  {
+   "code": "AXU-202",
+   "cat": "polar",
+   "name": {
+    "tr": "Soft Polar Ceket",
+    "en": "Soft Fleece Jacket",
+    "de": "Soft-Fleecejacke"
+   },
+   "desc": {
+    "tr": "Yumuşak dokulu polar ceket, kolda fermuarlı cep. Gri gövde, siyah omuz kombini.",
+    "en": "Soft-touch fleece jacket with a zip sleeve pocket; grey body with black shoulders.",
+    "de": "Weiche Fleecejacke mit Reißverschlusstasche am Ärmel; grauer Korpus, schwarze Schultern."
+   },
+   "fabric": {
+    "tr": "Soft polar",
+    "en": "Soft fleece",
+    "de": "Soft-Fleece"
+   },
+   "colors": [
+    {
+     "tr": "Gri / siyah",
+     "en": "Grey / black",
+     "de": "Grau / Schwarz",
+     "hex": "#6b6b6b",
+     "img": "ug-006"
+    }
+   ]
+  },
+  {
+   "code": "AXU-301",
+   "cat": "yelek",
+   "name": {
+    "tr": "Kapitone Yelek",
+    "en": "Quilted Vest",
+    "de": "Steppweste"
+   },
+   "desc": {
+    "tr": "Baklava kapitoneli, çıtçıtlı klasik yelek. Mağaza, otel ve ofis ekipleri için şık ve sıcak bir kat.",
+    "en": "Classic diamond-quilted snap vest; a smart, warm layer for retail, hotel and office teams.",
+    "de": "Klassische Weste mit Rautensteppung und Druckknöpfen; eine elegante, warme Lage für Handels-, Hotel- und Büroteams."
+   },
+   "colors": [
+    {
+     "tr": "Lacivert",
+     "en": "Navy",
+     "de": "Marineblau",
+     "hex": "#1f2c4d",
+     "img": "yl-004"
+    },
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "yl-005"
+    },
+    {
+     "tr": "Kiremit",
+     "en": "Brick red",
+     "de": "Ziegelrot",
+     "hex": "#a8432f",
+     "img": "yl-006"
+    },
+    {
+     "tr": "Kahverengi",
+     "en": "Brown",
+     "de": "Braun",
+     "hex": "#8a5a2b",
+     "img": "yl-007"
+    }
+   ]
+  },
+  {
+   "code": "AXU-302",
+   "cat": "yelek",
+   "name": {
+    "tr": "Kombinli Kapitone Yelek",
+    "en": "Panelled Quilted Vest",
+    "de": "Steppweste mit Einsätzen"
+   },
+   "desc": {
+    "tr": "Kapitone gövde ve düz yan paneller. Hafif, hareket rahatlığı veren, günlük kullanıma uygun yelek.",
+    "en": "Quilted body with flat side panels; light, easy to move in and made for daily wear.",
+    "de": "Gesteppter Korpus mit glatten Seiteneinsätzen; leicht, bewegungsfreundlich und für den Alltag gemacht."
+   },
+   "colors": [
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "yl-001"
+    }
+   ]
+  },
+  {
+   "code": "AXU-303",
+   "cat": "yelek",
+   "name": {
+    "tr": "Polar Astarlı Mikro Yelek",
+    "en": "Fleece-Lined Micro Vest",
+    "de": "Mikroweste mit Fleecefutter"
+   },
+   "desc": {
+    "tr": "İçi polar astarlı, fermuarlı mikro kumaş yelek. Soğuk depolar ve kış ayları için.",
+    "en": "Zip-up micro-fabric vest with fleece lining, for cold storage and winter months.",
+    "de": "Mikrofaserweste mit Reißverschluss und Fleecefutter, für Kühlhäuser und Wintermonate."
+   },
+   "fabric": {
+    "tr": "Mikro kumaş, polar astar",
+    "en": "Micro fabric, fleece lining",
+    "de": "Mikrofaser, Fleecefutter"
+   },
+   "colors": [
+    {
+     "tr": "Siyah / kırmızı astar",
+     "en": "Black / red lining",
+     "de": "Schwarz / rotes Futter",
+     "hex": "#1b1b1b",
+     "img": "yl-002"
+    },
+    {
+     "tr": "Siyah / gri biye",
+     "en": "Black / grey piping",
+     "de": "Schwarz / graue Paspel",
+     "hex": "#3a3a3a",
+     "img": "yl-003"
+    }
+   ]
+  },
+  {
+   "code": "AXU-304",
+   "cat": "yelek",
+   "name": {
+    "tr": "Peto Kombin Yelek",
+    "en": "Peto Contrast Vest",
+    "de": "Kontrastweste Peto"
+   },
+   "desc": {
+    "tr": "Siyah kapitone gövde, saks mavisi yan paneller. Sportif görünümlü, hafif yelek.",
+    "en": "Black quilted body with royal blue side panels; a light vest with a sporty look.",
+    "de": "Schwarzer gesteppter Korpus mit royalblauen Seiteneinsätzen; leichte Weste mit sportlichem Look."
+   },
+   "colors": [
+    {
+     "tr": "Siyah / saks",
+     "en": "Black / royal blue",
+     "de": "Schwarz / Royalblau",
+     "hex": "#1b1b1b",
+     "img": "yl-008"
+    }
+   ]
+  },
+  {
+   "code": "AXU-401",
+   "cat": "softshell",
+   "name": {
+    "tr": "Softshell Mont",
+    "en": "Softshell Jacket",
+    "de": "Softshelljacke"
+   },
+   "desc": {
+    "tr": "Rüzgâr kesen softshell kumaş, fermuarlı cepler. Dış saha, servis ve sürücü ekipleri için.",
+    "en": "Wind-resistant softshell with zip pockets, for field, service and driver teams.",
+    "de": "Winddichtes Softshell mit Reißverschlusstaschen, für Außendienst-, Service- und Fahrerteams."
+   },
+   "fabric": {
+    "tr": "Softshell",
+    "en": "Softshell",
+    "de": "Softshell"
+   },
+   "colors": [
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "ug-007"
+    }
+   ]
+  },
+  {
+   "code": "AXU-402",
+   "cat": "softshell",
+   "name": {
+    "tr": "Kapüşonlu Softshell Mont",
+    "en": "Hooded Softshell Jacket",
+    "de": "Softshelljacke mit Kapuze"
+   },
+   "desc": {
+    "tr": "Kapüşonlu softshell mont. Yağmurlu ve rüzgârlı havalarda açık alanda çalışanlar için.",
+    "en": "Hooded softshell jacket for people working outdoors in wind and rain.",
+    "de": "Softshelljacke mit Kapuze für alle, die bei Wind und Regen draußen arbeiten."
+   },
+   "fabric": {
+    "tr": "Softshell",
+    "en": "Softshell",
+    "de": "Softshell"
+   },
+   "colors": [
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "ug-008"
+    }
+   ]
+  },
+  {
+   "code": "AXU-403",
+   "cat": "softshell",
+   "name": {
+    "tr": "Softshell Yelek, Pilot Model",
+    "en": "Pilot Softshell Vest",
+    "de": "Softshellweste, Pilotenmodell"
+   },
+   "desc": {
+    "tr": "Dik yakalı, pilot model softshell yelek. Reflektör biyeli, fermuarlı cepli.",
+    "en": "Stand-collar pilot-style softshell vest with reflective piping and zip pockets.",
+    "de": "Softshellweste im Pilotenstil mit Stehkragen, Reflexpaspeln und Reißverschlusstaschen."
+   },
+   "fabric": {
+    "tr": "Softshell",
+    "en": "Softshell",
+    "de": "Softshell"
+   },
+   "colors": [
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "ug-009"
+    }
+   ]
+  },
+  {
+   "code": "AXU-404",
+   "cat": "softshell",
+   "name": {
+    "tr": "Su Geçirmez Softshell Yelek",
+    "en": "Waterproof Softshell Vest",
+    "de": "Wasserdichte Softshellweste"
+   },
+   "desc": {
+    "tr": "Su geçirmez softshell kumaş, ters fermuar detayı. Değişken havalarda dışarıda çalışan ekipler için.",
+    "en": "Waterproof softshell with a reverse zip, for teams working outdoors in changing weather.",
+    "de": "Wasserdichtes Softshell mit umgekehrtem Reißverschluss, für Teams im Außeneinsatz bei wechselhaftem Wetter."
+   },
+   "fabric": {
+    "tr": "Su geçirmez softshell",
+    "en": "Waterproof softshell",
+    "de": "Wasserdichtes Softshell"
+   },
+   "colors": [
+    {
+     "tr": "Siyah",
+     "en": "Black",
+     "de": "Schwarz",
+     "hex": "#1b1b1b",
+     "img": "ug-010"
+    }
+   ]
+  },
+  {
+   "code": "AXU-501",
+   "cat": "is-guvenligi",
+   "name": {
+    "tr": "İkaz Yeleği",
+    "en": "Hi-Vis Vest",
+    "de": "Warnweste"
+   },
+   "desc": {
+    "tr": "Reflektör şeritli, hafif ikaz yeleği. Depo, otopark, etkinlik ve saha ekiplerinin uzaktan kolayca görünmesi için.",
+    "en": "Lightweight hi-vis vest with reflective tape, so warehouse, parking, event and field teams are easy to spot.",
+    "de": "Leichte Warnweste mit Reflexstreifen, damit Lager-, Parkplatz-, Event- und Außenteams gut sichtbar sind."
+   },
+   "colors": [
+    {
+     "tr": "Sarı",
+     "en": "Yellow",
+     "de": "Gelb",
+     "hex": "#e9e31f",
+     "img": "ik-030"
+    },
+    {
+     "tr": "Turuncu",
+     "en": "Orange",
+     "de": "Orange",
+     "hex": "#f26a1b",
+     "img": "ik-027"
+    },
+    {
+     "tr": "Kırmızı",
+     "en": "Red",
+     "de": "Rot",
+     "hex": "#d1262c",
+     "img": "ik-028"
+    },
+    {
+     "tr": "Yeşil",
+     "en": "Green",
+     "de": "Grün",
+     "hex": "#2a9a4a",
+     "img": "ik-029"
+    }
+   ]
+  },
+  {
+   "code": "AXU-502",
+   "cat": "is-guvenligi",
+   "name": {
+    "tr": "Mühendis Yeleği",
+    "en": "Engineer's Vest",
+    "de": "Ingenieursweste"
+   },
+   "desc": {
+    "tr": "Çok cepli, reflektör şeritli, siyah kombinli yelek. Şantiye ve saha yöneticileri için hem görünür hem kullanışlı.",
+    "en": "Multi-pocket hi-vis vest with reflective tape and black panels; visible and practical for site supervisors.",
+    "de": "Warnweste mit vielen Taschen, Reflexstreifen und schwarzen Einsätzen; sichtbar und praktisch für Bauleiter."
+   },
+   "colors": [
+    {
+     "tr": "Sarı",
+     "en": "Yellow",
+     "de": "Gelb",
+     "hex": "#e9e31f",
+     "img": "ik-023"
+    },
+    {
+     "tr": "Turuncu",
+     "en": "Orange",
+     "de": "Orange",
+     "hex": "#f26a1b",
+     "img": "ik-024"
+    }
+   ]
+  },
+  {
+   "code": "AXU-503",
+   "cat": "is-guvenligi",
+   "name": {
+    "tr": "Fileli Mühendis Yeleği",
+    "en": "Mesh Engineer's Vest",
+    "de": "Ingenieursweste mit Mesh"
+   },
+   "desc": {
+    "tr": "Fileli bölümleri sayesinde sıcak havada nefes alır. Çok cepli, reflektör şeritli, siyah kombinli.",
+    "en": "Mesh panels keep it breathable in hot weather. Multi-pocket, reflective tape, black panels.",
+    "de": "Mesh-Einsätze sorgen bei Hitze für Luftzirkulation. Viele Taschen, Reflexstreifen, schwarze Einsätze."
+   },
+   "colors": [
+    {
+     "tr": "Sarı",
+     "en": "Yellow",
+     "de": "Gelb",
+     "hex": "#e9e31f",
+     "img": "ik-021"
+    },
+    {
+     "tr": "Turuncu",
+     "en": "Orange",
+     "de": "Orange",
+     "hex": "#f26a1b",
+     "img": "ik-022"
+    }
+   ]
+  },
+  {
+   "code": "AXU-504",
+   "cat": "is-guvenligi",
+   "name": {
+    "tr": "Reflektörlü Oxford Kaban",
+    "en": "Reflective Oxford Parka",
+    "de": "Oxford-Warnschutzparka"
+   },
+   "desc": {
+    "tr": "Lacivert kombinli, reflektör şeritli kışlık kaban. Soğukta açık alanda ve gece çalışan ekipler için.",
+    "en": "Winter parka with navy panels and reflective tape, for teams working outdoors in the cold and at night.",
+    "de": "Winterparka mit marineblauen Einsätzen und Reflexstreifen, für Teams, die bei Kälte und nachts draußen arbeiten."
+   },
+   "fabric": {
+    "tr": "Oxford",
+    "en": "Oxford",
+    "de": "Oxford"
+   },
+   "colors": [
+    {
+     "tr": "Sarı",
+     "en": "Yellow",
+     "de": "Gelb",
+     "hex": "#e9e31f",
+     "img": "ik-025"
+    },
+    {
+     "tr": "Turuncu",
+     "en": "Orange",
+     "de": "Orange",
+     "hex": "#f26a1b",
+     "img": "ik-026"
+    }
+   ]
+  }
+ ]
+}

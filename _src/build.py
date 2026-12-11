@@ -1,70 +1,154 @@
-# AXUTEX site build: _src/index.html (template) -> index.html (TR), en/index.html, de/index.html,
-# impressum.html, sitemap.xml, robots.txt.  Run from the repo root:  python3 _src/build.py
+# AXUTEX site build. Sources live in _src/:
+#   layout.html            shared page frame (header, footer, scripts)
+#   pages/*.html           page bodies; pages/_*.html are snippets used as {{INC:_name}}
+#   strings.json           every text in TR / EN / DE (data-t="key" in templates)
+#   katalog.json           workwear collection (AXU codes)
+#   harita.json            projected points for the Europe shipping map
+# Run from the repo root:  python3 _src/build.py
 # When the domain moves to axutex.com, change BASE and rebuild.
-import html, json, os, re
+import html, json, math, os, re, time
 
 BASE = "https://kerem3409.github.io/axutex-site/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = open(os.path.join(ROOT, "_src", "index.html"), encoding="utf-8").read()
+SRC = os.path.join(ROOT, "_src")
+rd = lambda *p: open(os.path.join(SRC, *p), encoding="utf-8").read()
+T = json.loads(rd("strings.json"))
+KAT = json.loads(rd("katalog.json"))
+MAP = json.loads(rd("harita.json"))
+LAYOUT = rd("layout.html")
+VER = time.strftime("%Y%m%d%H%M")
+LANGS = ("tr", "en", "de")
+DIR = {"tr": "", "en": "en/", "de": "de/"}
+LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE"}
+esc = lambda s: html.escape(s, quote=True)
+
+PAGES = {  # id: (template, nav label key, file name per language)
+    "home": ("home", "n0", {"tr": "index.html", "en": "index.html", "de": "index.html"}),
+    "products": ("products", "n5", {"tr": "urunler.html", "en": "products.html", "de": "produkte.html"}),
+    "workwear": ("workwear", "nw", {"tr": "is-elbiseleri.html", "en": "workwear.html", "de": "arbeitskleidung.html"}),
+    "about": ("about", "n6", {"tr": "hakkimizda.html", "en": "about.html", "de": "ueber-uns.html"}),
+    "contact": ("contact", "n4", {"tr": "iletisim.html", "en": "contact.html", "de": "kontakt.html"}),
+}
+NAV = ("home", "products", "workwear", "about", "contact")
 
 META = {
-    "tr": ("AXUTEX | Tekstil Üretimi · Aydın",
-           "AXUTEX: Aydın’da kesim, nakış, dikim, ütü ve paketleme. Markalara özel üretim, marka geliştirme ve kurumlara özel iş kıyafetleri. Küçük adetler, aylık 20.000 adet kapasite."),
-    "en": ("AXUTEX | Clothing Manufacturer in Türkiye – Private Label & Workwear",
-           "Clothing manufacturer in Aydın, Türkiye: private label and contract manufacturing, cutting, embroidery, sewing and packing, custom workwear and stock products. Small quantities welcome."),
-    "de": ("AXUTEX | Bekleidungshersteller in der Türkei – Private Label & Lohnfertigung",
-           "Bekleidungshersteller in Aydın, Türkei: Private Label und Lohnfertigung, Zuschnitt, Stickerei, Nähen und Verpackung, individuelle Arbeitskleidung und Lagerware. Kleine Stückzahlen möglich, Ansprechpartner in Deutschland."),
+    "home": {
+        "tr": ("AXUTEX | Tekstil Üretimi · Aydın", "AXUTEX: Aydın’da kesim, nakış, dikim, ütü ve paketleme. Markalara özel üretim, marka geliştirme ve kurumlara özel iş kıyafetleri. Küçük adetler, aylık 20.000 adet kapasite."),
+        "en": ("AXUTEX | Clothing Manufacturer in Türkiye – Private Label & Workwear", "Clothing manufacturer in Aydın, Türkiye: private label and contract manufacturing, cutting, embroidery, sewing and packing, custom workwear and stock products. Small quantities welcome."),
+        "de": ("AXUTEX | Bekleidungshersteller in der Türkei – Private Label & Lohnfertigung", "Bekleidungshersteller in Aydın, Türkei: Private Label und Lohnfertigung, Zuschnitt, Stickerei, Nähen und Verpackung, individuelle Arbeitskleidung und Lagerware. Kleine Stückzahlen möglich, Ansprechpartner in Deutschland."),
+    },
+    "products": {
+        "tr": ("Ürünlerimiz | AXUTEX Tekstil Üretimi", "Sweatshirt, tişört, bluz, pijama ve takımlar, iş kıyafetleri ve özel üretim. Stoktan etiketsiz veya kendi etiketinizle hemen teslim ürünler."),
+        "en": ("Products | AXUTEX Clothing Manufacturer in Türkiye", "Sweatshirts, T-shirts, blouses, pyjamas and sets, workwear and custom production. Stock items without a label or with your own label, ready to ship."),
+        "de": ("Produkte | AXUTEX Bekleidungshersteller in der Türkei", "Sweatshirts, T-Shirts, Blusen, Schlafanzüge und Sets, Arbeitskleidung und Sonderanfertigung. Lagerware ohne Label oder mit Ihrem eigenen Label, sofort lieferbar."),
+    },
+    "workwear": {
+        "tr": ("İş Elbiseleri | Kurumlara Özel İş Kıyafetleri · AXUTEX", "Kurumlara ve özel işletmelere iş elbiseleri: polo, tişört, polar, yelek, softshell ve iş güvenliği ürünleri. Logo nakış ve baskı, firmaya özel üretim."),
+        "en": ("Workwear with Your Logo | AXUTEX, Türkiye", "Workwear for institutions and businesses: polos, T-shirts, fleece, vests, softshell and hi-vis. Logo embroidery and printing, made-to-order production."),
+        "de": ("Arbeitskleidung mit Logo aus der Türkei | AXUTEX", "Arbeitskleidung für Institutionen und Unternehmen: Poloshirts, T-Shirts, Fleece, Westen, Softshell und Warnschutz. Logo gestickt oder gedruckt, individuelle Fertigung."),
+    },
+    "about": {
+        "tr": ("Hakkımızda | AXUTEX · 2009’dan beri tekstil üretimi", "2009’dan bu yana tekstil üretimi. Aydın’daki tesisimizde markalara özel üretim, toptan satış ve iş kıyafetleri; aylık 20.000 adet kapasite."),
+        "en": ("About us | AXUTEX, textile production since 2009", "Textile production since 2009. Private label manufacturing, wholesale and workwear at our facility in Aydın, Türkiye; 20,000 pieces a month."),
+        "de": ("Über uns | AXUTEX, Textilproduktion seit 2009", "Textilproduktion seit 2009. Private-Label-Fertigung, Großhandel und Arbeitskleidung in unserem Werk in Aydın, Türkei; 20.000 Teile pro Monat."),
+    },
+    "contact": {
+        "tr": ("İletişim ve Teklif | AXUTEX", "Modelinizi ve adedinizi yazın, teklifinizi hazırlayalım. E-posta, telefon ve WhatsApp; Almanya’da irtibat kişisi."),
+        "en": ("Contact & Quote | AXUTEX", "Send us your model and quantity and we will prepare a quote. Email, phone and WhatsApp; contact person in Germany."),
+        "de": ("Kontakt & Angebot | AXUTEX", "Senden Sie uns Modell und Stückzahl, wir erstellen Ihr Angebot. E-Mail, Telefon und WhatsApp; Ansprechpartner in Deutschland."),
+    },
 }
-PATH = {"tr": "", "en": "en/", "de": "de/"}
-LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE"}
 
 
-def dictionary():
-    """Read the T={tr:{...},en:{...},de:{...}} object from the template's script."""
-    body = re.search(r"var T=\{(.*?)\n\};", SRC, re.S).group(1)
-    out = {}
-    for lang in ("tr", "en", "de"):
-        m = re.search(r"(?m)^" + lang + r":\{(.*?)\}(?:,\s*$|\s*$)", body + "\n", re.S)
-        obj = re.sub(r"([{,]\s*)([A-Za-z0-9]+):", r'\1"\2":', "{" + m.group(1) + "}")
-        out[lang] = json.loads(obj)
-    return out
+def href(page, lang, from_lang):
+    """Relative link from a page in from_lang to `page` in `lang`."""
+    up = "" if from_lang == "tr" else "../"
+    f = PAGES[page][2][lang]
+    target = DIR[lang] + ("" if f == "index.html" else f)
+    return up + target if (up + target) else "./"
 
 
-T = dictionary()
+def absurl(page, lang):
+    f = PAGES[page][2][lang]
+    return BASE + DIR[lang] + ("" if f == "index.html" else f)
 
 
-def page(lang):
-    p = "" if lang == "tr" else "../"
-    s = SRC
+def catalog(lang):
     t = T[lang]
-    # prerender every translated element and the image alt texts
-    s = re.sub(r'(<(\w+)[^>]*\sdata-t="(\w+)"[^>]*>)(</\2>)',
-               lambda m: m.group(1) + html.escape(t[m.group(3)], quote=False) + m.group(4), s)
-    s = re.sub(r'alt="" data-alt="(\w+)"', lambda m: 'alt="AXUTEX – %s"' % html.escape(t[m.group(1)]), s)
-    alt = "\n".join('<link rel="alternate" hreflang="%s" href="%s%s">' % (l, BASE, PATH[l]) for l in PATH)
-    extra = [
-        '<link rel="canonical" href="%s%s">' % (BASE, PATH[lang]),
-        alt,
-        '<link rel="alternate" hreflang="x-default" href="%s">' % BASE,
-        '<meta property="og:type" content="website">',
-        '<meta property="og:title" content="%s">' % html.escape(META[lang][0]),
-        '<meta property="og:description" content="%s">' % html.escape(META[lang][1]),
-        '<meta property="og:url" content="%s%s">' % (BASE, PATH[lang]),
-        '<meta property="og:image" content="%simages/hero.jpg">' % BASE,
-        '<meta property="og:locale" content="%s">' % LOCALE[lang],
-    ]
-    if lang == "tr":  # first visit from a German/English browser -> that language's page (not for crawlers)
-        extra.append('<script>try{var s=localStorage.getItem("axl");if(!s&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))'
-                     's=(navigator.language||"").slice(0,2);if(s==="de"||s==="en")location.replace(s+"/"+location.hash)}catch(x){}</script>')
-    rep = {
-        "{{LANG}}": lang, "{{TITLE}}": html.escape(META[lang][0]), "{{DESC}}": html.escape(META[lang][1]),
-        "{{HEAD_EXTRA}}": "\n".join(extra), "{{P}}": p,
-        "{{U_tr}}": p or "./", "{{U_en}}": p + "en/", "{{U_de}}": p + "de/", "{{U_imp}}": p + "impressum.html",
-    }
-    for k, v in rep.items():
-        s = s.replace(k, v)
-    assert "{{" not in s, re.findall(r"\{\{\w+\}\}", s)
-    return s
+    tabs = ['<button type="button" class="on" aria-pressed="true" data-c="all">%s</button>' % esc(t["wk_all"])]
+    tabs += ['<button type="button" aria-pressed="false" data-c="%s">%s</button>' % (c["id"], esc(c[lang])) for c in KAT["cats"]]
+    cards = []
+    for it in KAT["items"]:
+        c0 = it["colors"][0]
+        name = it["name"][lang]
+        meta = ""
+        if "fabric" in it:
+            meta += '<div class="kmeta"><b>%s:</b> %s</div>' % (esc(t["wk_f"]), esc(it["fabric"][lang]))
+        if "size" in it:
+            meta += '<div class="kmeta"><b>%s:</b> %s</div>' % (esc(t["wk_s"]), esc(it["size"][lang]))
+        sw = ""
+        if len(it["colors"]) > 1:
+            sw = '<div class="sw" role="group" aria-label="%s">%s</div>' % (esc(t["wk_c"]), "".join(
+                '<button type="button"%s aria-pressed="%s" title="%s" aria-label="%s" style="background:%s" data-img="{{P}}images/katalog/%s.webp" data-alt="%s"></button>' % (
+                    ' class="on"' if i == 0 else "", "true" if i == 0 else "false", esc(c[lang]), esc(c[lang]), c["hex"], c["img"],
+                    esc("%s %s – %s" % (it["code"], name, c[lang]))) for i, c in enumerate(it["colors"])))
+        cards.append(
+            '<article class="kcard" data-cat="%s"><figure><img loading="lazy" width="600" height="720" src="{{P}}images/katalog/%s.webp" alt="%s"></figure>'
+            '<div class="kb"><span class="kcode">%s</span><h3>%s</h3><p>%s</p>%s%s<div class="kcol">%s</div>'
+            '<a class="btn" href="{{U:contact}}?urun=%s">%s</a></div></article>' % (
+                it["cat"], c0["img"], esc("%s %s – %s" % (it["code"], name, c0[lang])), it["code"], esc(name), esc(it["desc"][lang]),
+                meta, sw, esc(c0[lang]) if len(it["colors"]) > 1 else esc(t["wk_c"] + ": " + c0[lang]), it["code"], esc(t["wk_q"])))
+    return '<div class="ktabs" role="group">%s</div>\n<div class="kgrid">\n%s\n</div>' % ("".join(tabs), "\n".join(cards))
+
+
+def reach_map(lang, p):
+    t = T[lang]
+    W, H = MAP["W"], MAP["H"]
+    ox, oy = MAP["origin"]
+
+    pts = [xy for k_, xy in MAP["de"].items() if k_ != "label"] + list(MAP["others"].values())
+    angs = sorted(math.atan2(oy - y, x - ox) for x, y in pts)
+    mid = (angs[0] + angs[-1]) / 2
+
+    def curve(x, y, bend=0.0):
+        # fan the routes out: the farther a route points from the middle direction, the more it bows outwards
+        dx, dy = x - ox, y - oy
+        L = math.hypot(dx, dy)
+        a = math.atan2(-dy, dx)
+        k = 0.06 - 1.1 * (a - mid) + bend
+        nx, ny = dy / L, -dx / L
+        cx, cy = (ox + x) / 2 - nx * L * k, (oy + y) / 2 - ny * L * k
+        return "M%.1f,%.1fQ%.1f,%.1f %.1f,%.1f" % (ox, oy, cx, cy, x, y)
+
+    routes, cities, labels = [], [], []
+    k = 0
+    for name, (x, y) in MAP["de"].items():
+        if name == "label":
+            continue
+        d = curve(x, y)
+        delay = "%.2fs" % (k * 0.5)
+        routes.append('<path class="rt-base de" d="%s" marker-end="url(#ra)"/><path class="rt-glow" d="%s" pathLength="1000" style="--d:%s"/>' % (d, d, delay))
+        cities.append('<circle class="rt-city" cx="%.1f" cy="%.1f" r="4.5" style="--d:%s"/>' % (x, y, delay))
+        k += 1
+    LBL = {"nl": (-10, -8, "end"), "be": (-10, 12, "end"), "fr": (-10, 16, "end"), "gb": (-10, -6, "end"), "dk": (9, -6, "start"),
+           "se": (9, -4, "start"), "pl": (10, -6, "start"), "cz": (10, 16, "start"), "at": (10, 14, "start"), "ch": (-10, 16, "end"), "it": (-10, 16, "end")}
+    for name, (x, y) in MAP["others"].items():
+        d = curve(x, y)
+        delay = "%.2fs" % (k * 0.5 % 5.6)
+        routes.append('<path class="rt-base" d="%s" marker-end="url(#ra)"/><path class="rt-glow" d="%s" pathLength="1000" style="--d:%s"/>' % (d, d, delay))
+        cities.append('<circle class="rt-city" cx="%.1f" cy="%.1f" r="3.5" style="--d:%s"/>' % (x, y, delay))
+        dx, dy, anc = LBL[name]
+        labels.append('<text class="rt-label minor" x="%.1f" y="%.1f" text-anchor="%s">%s</text>' % (x + dx, y + dy, anc, esc(t["c_" + name])))
+        k += 1
+    lx, ly = MAP["de"]["label"]
+    labels.append('<text class="rt-label big" x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (lx - 4, ly + 6, esc(t["c_de"])))
+    labels.append('<text class="rt-label org" x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (ox, oy + 30, esc(t["c_or"])))
+    svg = ('<svg viewBox="0 0 %d %d" aria-hidden="true"><defs><marker id="ra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">'
+           '<path d="M1,1L9,5L1,9" fill="none" stroke="#7ff0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>'
+           '<g>%s</g><g>%s</g><circle class="rt-ring" cx="%.1f" cy="%.1f" r="7"/><circle class="rt-origin" cx="%.1f" cy="%.1f" r="6"/><g>%s</g></svg>') % (
+        W, H, "".join(routes), "".join(cities), ox, oy, ox, oy, "".join(labels))
+    return '<div class="reach-map" role="img" aria-label="%s"><img src="%simages/avrupa-harita.svg" alt="" width="%d" height="%d" loading="lazy">%s</div>' % (
+        esc(t["re_a"]), p, W, H, svg)
 
 
 IMPRESSUM = """<!doctype html>
@@ -98,6 +182,66 @@ E-Mail: <a href="mailto:info@axutex.com">info@axutex.com</a></p>
 </div></body></html>
 """
 
+def render(page, lang):
+    tpl, _, files = PAGES[page]
+    t = T[lang]
+    p = "" if lang == "tr" else "../"
+    body = rd("pages", tpl + ".html")
+    body = re.sub(r"\{\{INC:(\w+)\}\}", lambda m: rd("pages", m.group(1) + ".html"), body)
+    if "{{CATALOG}}" in body:
+        body = body.replace("{{CATALOG}}", catalog(lang))
+    if "{{MAP}}" in body:
+        body = body.replace("{{MAP}}", reach_map(lang, p))
+    s = LAYOUT.replace("{{BODY}}", body)
+
+    nav = "".join('<a href="{{U:%s}}"%s>%s</a>' % (n, ' class="active" aria-current="page"' if n == page else "", esc(t[PAGES[n][1]])) for n in NAV)
+    foot = "".join('<li><a href="{{U:%s}}">%s</a></li>' % (n, esc(t[PAGES[n][1]])) for n in NAV)
+    sw = '<div class="header-lang" role="group" aria-label="Language">%s</div>' % "".join(
+        '<span class="is-current" aria-current="true">%s</span>' % l.upper() if l == lang else
+        '<a data-l="%s" href="%s" hreflang="%s" lang="%s">%s</a>' % (l, href(page, l, lang), l, l, l.upper()) for l in LANGS)
+
+    title, desc = META[page][lang]
+    alts = "\n".join('<link rel="alternate" hreflang="%s" href="%s">' % (l, absurl(page, l)) for l in LANGS)
+    extra = [
+        '<link rel="canonical" href="%s">' % absurl(page, lang), alts,
+        '<link rel="alternate" hreflang="x-default" href="%s">' % absurl(page, "tr"),
+        '<meta property="og:type" content="website">',
+        '<meta property="og:title" content="%s">' % esc(title),
+        '<meta property="og:description" content="%s">' % esc(desc),
+        '<meta property="og:url" content="%s">' % absurl(page, lang),
+        '<meta property="og:image" content="%simages/hero.jpg">' % BASE,
+        '<meta property="og:locale" content="%s">' % LOCALE[lang],
+    ]
+    if lang == "tr":  # first visit from a German/English browser -> same page in that language (not for crawlers)
+        extra.append('<script>try{var s=localStorage.getItem("axl");if(!s&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))'
+                     's=(navigator.language||"").slice(0,2);var u={en:"%s",de:"%s"}[s];if(u)location.replace(u+location.search+location.hash)}catch(x){}</script>'
+                     % (href(page, "en", "tr"), href(page, "de", "tr")))
+
+    tr_first = lang == "tr"   # Turkish visitors: WhatsApp first; others: e-mail first
+    s = s.replace('<button class="btn" type="submit" id="sm"', '<button class="%s" style="order:%d" type="submit" id="sm"' % ("btn alt2" if tr_first else "btn", 2 if tr_first else 1))
+    s = s.replace('<button class="btn alt2" type="submit" id="sw"', '<button class="%s" style="order:%d" type="submit" id="sw"' % ("btn" if tr_first else "btn alt2", 1 if tr_first else 2))
+
+    ax = {k: t[k] for k in ("wg", "we", "ms", "wq")}
+    rep = {
+        "{{LANG}}": lang, "{{TITLE}}": esc(title), "{{DESC}}": esc(desc), "{{HEAD_EXTRA}}": "\n".join(extra),
+        "{{NAV}}": nav, "{{FOOTNAV}}": foot, "{{LANGSW}}": sw, "{{VER}}": VER,
+        "{{TEL}}": "+491776066511" if lang == "de" else "+905367040944",
+        "{{WATXT}}": html.escape(__import__("urllib.parse").parse.quote(t["wat"])),
+        "{{AXJSON}}": json.dumps(ax, ensure_ascii=False).replace("</", "<\\/"),
+        "{{U:imp}}": p + "impressum.html",
+    }
+    for k, v in rep.items():
+        s = s.replace(k, v)
+    s = re.sub(r"\{\{U:(\w+)\}\}", lambda m: href(m.group(1), lang, lang), s)
+    s = re.sub(r"\{\{T:(\w+)\}\}", lambda m: esc(t[m.group(1)]), s)
+    s = s.replace("{{P}}", p)
+    # prerender texts and image alt texts
+    s = re.sub(r'(<(\w+)[^>]*\sdata-t="(\w+)"[^>]*>)(</\2>)', lambda m: m.group(1) + html.escape(t[m.group(3)], quote=False) + m.group(4), s)
+    s = re.sub(r'alt="" data-alt="(\w+)"', lambda m: 'alt="AXUTEX – %s"' % esc(t[m.group(1)]), s)
+    left = re.findall(r"\{\{[^}]*\}\}|data-t=\"\w+\"></", s)
+    assert not left, (page, lang, left[:5])
+    return s
+
 
 def write(rel, text):
     path = os.path.join(ROOT, rel)
@@ -105,11 +249,11 @@ def write(rel, text):
     open(path, "w", encoding="utf-8").write(text)
 
 
-write("index.html", page("tr"))
-write("en/index.html", page("en"))
-write("de/index.html", page("de"))
+for page, (_, _, files) in PAGES.items():
+    for lang in LANGS:
+        write(DIR[lang] + files[lang], render(page, lang))
 write("impressum.html", IMPRESSUM)
-urls = "".join("<url><loc>%s%s</loc></url>\n" % (BASE, PATH[l]) for l in PATH)
+urls = "".join("<url><loc>%s</loc></url>\n" % absurl(pg, l) for pg in PAGES for l in LANGS)
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls)
 write("robots.txt", "User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % BASE)
-print("built: index.html, en/, de/, impressum.html, sitemap.xml, robots.txt")
+print("built %d pages + impressum, sitemap, robots" % (len(PAGES) * len(LANGS)))
