@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kerem3409.github.io/axutex-site/sitemap.xml
