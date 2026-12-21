@@ -128,8 +128,8 @@ def products(lang):
     return ('<div class="uk-tabs" role="group">%s</div>\n<div class="uk-grid">\n%s\n</div>\n'
             '<dialog id="uk-dlg" aria-labelledby="uk-n"><button type="button" class="uk-x" aria-label="%s">×</button>'
             '<div class="uk-gal"><img id="uk-img" src="data:," alt=""><div id="uk-th"></div></div>'
-            '<div class="uk-info"><span class="uk-cat" id="uk-c"></span><h2 id="uk-n"></h2><p id="uk-d"></p>'
-            '<p id="uk-cl" class="uk-cl"></p><div id="uk-sw"></div><dl id="uk-s"></dl><p id="uk-no" class="uk-note"></p>'
+            '<div class="uk-info"><span class="uk-cat" id="uk-c"></span><h2 id="uk-n"></h2>'
+            '<p id="uk-cl" class="uk-cl"></p><div id="uk-sw"></div><p id="uk-d"></p><dl id="uk-s"></dl><p id="uk-no" class="uk-note"></p>'
             '<a class="btn" id="uk-wa" target="_blank" rel="noopener">%s</a> <a class="uk-form" href="{{U:contact}}">%s</a></div></dialog>\n'
             '<script type="application/json" id="uk-data">%s</script>') % (
         "".join(tabs), "\n".join(cards), esc(t["u_close"]), esc(t["u_wa"]), esc(t["u_form"]), js)
