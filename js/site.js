@@ -43,6 +43,58 @@
     };
   }
 
+  // Products page: category tabs and product window
+  var ud = document.getElementById("uk-data");
+  if (ud) {
+    var U = JSON.parse(ud.textContent), dlg = document.getElementById("uk-dlg"), $ = function (i) { return document.getElementById(i); };
+    var el = function (tag, text) { var e = document.createElement(tag); if (text) e.textContent = text; return e; };
+    var uc = document.querySelectorAll(".uk-card");
+    var ut = document.querySelectorAll(".uk-tabs button");
+    ut.forEach(function (b) {
+      b.onclick = function () {
+        ut.forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        uc.forEach(function (c) { c.hidden = !(b.dataset.c === "all" || c.dataset.cat === b.dataset.c); });
+      };
+    });
+    var mark = function (box, btn) { Array.prototype.forEach.call(box.children, function (x) { x.classList.toggle("on", x === btn); }); };
+    var gallery = function (list, alt) {
+      var box = $("uk-th"), main = $("uk-img");
+      box.textContent = ""; box.hidden = list.length < 2;
+      main.src = list[0]; main.alt = alt;
+      list.forEach(function (src, i) {
+        var b = el("button"), im = el("img"); b.type = "button"; im.src = src; im.alt = alt + " " + (i + 1); b.appendChild(im);
+        b.onclick = function () { main.src = src; mark(box, b); };
+        box.appendChild(b);
+        if (!i) b.className = "on";
+      });
+    };
+    var open = function (id) {
+      var p = U.p[id]; if (!p) return;
+      $("uk-c").textContent = p.cat; $("uk-n").textContent = p.name; $("uk-d").textContent = p.desc;
+      $("uk-no").textContent = p.note;
+      var s = $("uk-s"); s.textContent = "";
+      p.specs.forEach(function (r) { var d = el("div"); d.appendChild(el("dt", r[0])); d.appendChild(el("dd", r[1])); s.appendChild(d); });
+      var sw = $("uk-sw"), cl = $("uk-cl"); sw.textContent = ""; sw.hidden = cl.hidden = !p.colors.length;
+      var wa = function (color) {
+        $("uk-wa").href = "https://wa.me/905367040944?text=" + encodeURIComponent(U.msg.replace("{p}", p.name + (color ? " (" + color + ")" : "")));
+      };
+      var pick = function (c, b) {
+        mark(sw, b); cl.textContent = U.colour + ": " + c.name; wa(c.name);
+        gallery(c.imgs.length ? c.imgs : p.imgs, p.name + " – " + c.name);
+      };
+      p.colors.forEach(function (c) {
+        var b = el("button"); b.type = "button"; b.title = c.name; b.setAttribute("aria-label", c.name); b.style.background = c.hex;
+        b.onclick = function () { pick(c, b); };
+        sw.appendChild(b);
+      });
+      if (p.colors.length) pick(p.colors[0], sw.firstChild); else { gallery(p.imgs, p.name); wa(); }
+      dlg.showModal(); dlg.scrollTop = 0;
+    };
+    uc.forEach(function (c) { c.onclick = function () { open(c.dataset.id); }; });
+    dlg.querySelector(".uk-x").onclick = function () { dlg.close(); };
+    dlg.onclick = function (e) { if (e.target === dlg) dlg.close(); };
+  }
+
   // Workwear catalogue: category tabs and colour swatches
   var tabs = document.querySelectorAll(".ktabs button");
   tabs.forEach(function (b) {

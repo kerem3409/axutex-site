@@ -15,6 +15,7 @@ rd = lambda *p: open(os.path.join(SRC, *p), encoding="utf-8").read()
 T = json.loads(rd("strings.json"))
 KAT = json.loads(rd("katalog.json"))
 MAP = json.loads(rd("harita.json"))
+URN = json.loads(rd("urunler.json"))  # products shown on the products page
 LAYOUT = rd("layout.html")
 VER = time.strftime("%Y%m%d%H%M")
 LANGS = ("tr", "en", "de")
@@ -38,9 +39,9 @@ META = {
         "de": ("AXUTEX | Bekleidungshersteller in der Türkei – Private Label & Lohnfertigung", "Bekleidungshersteller in Aydın, Türkei: Private Label und Lohnfertigung, Zuschnitt, Stickerei, Nähen und Verpackung, individuelle Arbeitskleidung und Lagerware. Kleine Stückzahlen möglich, Ansprechpartner in Deutschland."),
     },
     "products": {
-        "tr": ("Ürünlerimiz | AXUTEX Tekstil Üretimi", "Sweatshirt, tişört, bluz, pijama ve takımlar, iş kıyafetleri ve özel üretim. Stoktan etiketsiz veya kendi etiketinizle hemen teslim ürünler."),
-        "en": ("Products | AXUTEX Clothing Manufacturer in Türkiye", "Sweatshirts, T-shirts, blouses, pyjamas and sets, workwear and custom production. Stock items without a label or with your own label, ready to ship."),
-        "de": ("Produkte | AXUTEX Bekleidungshersteller in der Türkei", "Sweatshirts, T-Shirts, Blusen, Schlafanzüge und Sets, Arbeitskleidung und Sonderanfertigung. Lagerware ohne Label oder mit Ihrem eigenen Label, sofort lieferbar."),
+        "tr": ("Ürünlerimiz | AXUTEX Tekstil Üretimi", "Tişört, sweatshirt, alt giyim ve takımlar; renkler ve kumaş detayları. Stoktan etiketsiz veya kendi etiketinizle hemen teslim ürünler."),
+        "en": ("Products | AXUTEX Clothing Manufacturer in Türkiye", "T-shirts, sweatshirts, bottoms and sets with colours and fabric details. Stock items without a label or with your own label, ready to ship."),
+        "de": ("Produkte | AXUTEX Bekleidungshersteller in der Türkei", "T-Shirts, Sweatshirts, Hosen und Sets mit Farben und Stoffdetails. Lagerware ohne Label oder mit Ihrem eigenen Label, sofort lieferbar."),
     },
     "workwear": {
         "tr": ("İş Elbiseleri | Kurumlara Özel İş Kıyafetleri · AXUTEX", "Kurumlara ve özel işletmelere iş elbiseleri: polo, tişört, polar, yelek, softshell ve iş güvenliği ürünleri. Logo nakış ve baskı, firmaya özel üretim."),
@@ -99,6 +100,39 @@ def catalog(lang):
                 it["cat"], c0["img"], esc("%s %s – %s" % (it["code"], name, c0[lang])), it["code"], esc(name), esc(it["desc"][lang]),
                 meta, sw, esc(c0[lang]) if len(it["colors"]) > 1 else esc(t["wk_c"] + ": " + c0[lang]), it["code"], esc(t["wk_q"])))
     return '<div class="ktabs" role="group">%s</div>\n<div class="kgrid">\n%s\n</div>' % ("".join(tabs), "\n".join(cards))
+
+
+def products(lang):
+    t = T[lang]
+    img = lambda n: "{{P}}images/urunler/" + n
+    cat = {c["id"]: c[lang] for c in URN["cats"]}
+    tabs = ['<button type="button" class="on" aria-pressed="true" data-c="all">%s</button>' % esc(t["u_all"])]
+    tabs += ['<button type="button" aria-pressed="false" data-c="%s">%s</button>' % (k, esc(v)) for k, v in cat.items()]
+    cards, data = [], {}
+    for it in URN["items"]:
+        i, name = it["id"], it["name"][lang]
+        meta = ""
+        if it["colors"]:
+            meta = '<span class="uk-meta">%s<small>%d %s</small></span>' % (
+                "".join('<i style="background:%s"></i>' % c["hex"] for c in it["colors"][:8]), len(it["colors"]), esc(t["u_colors"]))
+        badge = '<span class="uk-badge">%s</span>' % esc(t["u_stock"]) if it["stock"] else ""
+        cards.append(
+            '<button type="button" class="uk-card" id="%s" data-id="%s" data-cat="%s">%s<img loading="lazy" width="600" height="720" src="%s" alt="%s">'
+            '<span class="uk-body"><span class="uk-cat">%s</span><span class="uk-name">%s</span>%s</span></button>' % (
+                i, i, it["cat"], badge, img(it["card"]), esc(name), esc(cat[it["cat"]]), esc(name), meta))
+        data[i] = {
+            "cat": cat[it["cat"]], "name": name, "desc": it["desc"][lang], "note": it["note"][lang] if it["note"] else "",
+            "specs": [[a[lang], b[lang]] for a, b in it["specs"]], "imgs": [img(n) for n in it["imgs"]],
+            "colors": [{"name": c["name"][lang], "hex": c["hex"], "imgs": [img(n) for n in c["imgs"]]} for c in it["colors"]]}
+    js = json.dumps({"msg": t["u_msg"], "colour": t["u_colour"], "p": data}, ensure_ascii=False).replace("</", "<\\/")
+    return ('<div class="uk-tabs" role="group">%s</div>\n<div class="uk-grid">\n%s\n</div>\n'
+            '<dialog id="uk-dlg" aria-labelledby="uk-n"><button type="button" class="uk-x" aria-label="%s">×</button>'
+            '<div class="uk-gal"><img id="uk-img" src="data:," alt=""><div id="uk-th"></div></div>'
+            '<div class="uk-info"><span class="uk-cat" id="uk-c"></span><h2 id="uk-n"></h2><p id="uk-d"></p>'
+            '<p id="uk-cl" class="uk-cl"></p><div id="uk-sw"></div><dl id="uk-s"></dl><p id="uk-no" class="uk-note"></p>'
+            '<a class="btn" id="uk-wa" target="_blank" rel="noopener">%s</a> <a class="uk-form" href="{{U:contact}}">%s</a></div></dialog>\n'
+            '<script type="application/json" id="uk-data">%s</script>') % (
+        "".join(tabs), "\n".join(cards), esc(t["u_close"]), esc(t["u_wa"]), esc(t["u_form"]), js)
 
 
 def reach_map(lang, p):
@@ -177,6 +211,8 @@ def render(page, lang):
     body = re.sub(r"\{\{INC:(\w+)\}\}", lambda m: rd("pages", m.group(1) + ".html"), body)
     if "{{CATALOG}}" in body:
         body = body.replace("{{CATALOG}}", catalog(lang))
+    if "{{URUNLER}}" in body:
+        body = body.replace("{{URUNLER}}", products(lang))
     if "{{MAP}}" in body:
         body = body.replace("{{MAP}}", reach_map(lang, p))
     s = LAYOUT.replace("{{BODY}}", body)

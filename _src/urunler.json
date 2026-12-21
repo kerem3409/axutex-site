@@ -1,0 +1,1764 @@
+{
+ "cats": [
+  {
+   "id": "tisort",
+   "tr": "Tişört",
+   "en": "Tişört",
+   "de": "T-Shirts"
+  },
+  {
+   "id": "sweatshirt",
+   "tr": "Sweatshirt",
+   "en": "Sweatshirt",
+   "de": "Sweatshirts"
+  },
+  {
+   "id": "alt-giyim",
+   "tr": "Alt Giyim",
+   "en": "Alt Giyim",
+   "de": "Hosen & Shorts"
+  },
+  {
+   "id": "takimlar",
+   "tr": "Takımlar",
+   "en": "Takımlar",
+   "de": "Sets"
+  }
+ ],
+ "items": [
+  {
+   "id": "polo-yaka",
+   "cat": "tisort",
+   "name": {
+    "tr": "AT-101 Polo Yaka Tişört",
+    "en": "AT-101 Polo Yaka Tişört",
+    "de": "AT-101 Poloshirt"
+   },
+   "desc": {
+    "tr": "Pike kumaş, düğmeli pat ve ribana yakayla; mağaza koleksiyonları ve kurumsal kullanım için.",
+    "en": "Pike kumaş, düğmeli pat ve ribana yakayla; mağaza koleksiyonları ve kurumsal kullanım için.",
+    "de": "Piqué mit Knopfleiste und Rippkragen; für Handelskollektionen und Firmenbekleidung."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "Pike örme · %100 pamuk veya pamuk/polyester",
+      "en": "Pike örme · %100 pamuk veya pamuk/polyester",
+      "de": "Piqué-Strick · 100 % Baumwolle oder Baumwolle/Polyester"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "200 – 240 g/m²",
+      "en": "200 – 240 g/m²",
+      "de": "200 – 240 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular · slim",
+      "en": "Regular · slim",
+      "de": "Regular · slim"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Düğmeli pat, ribana yaka ve kol ağzı, yırtmaçlı etek",
+      "en": "Düğmeli pat, ribana yaka ve kol ağzı, yırtmaçlı etek",
+      "de": "Knopfleiste, Rippkragen und -bündchen, Saum mit Seitenschlitzen"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Haki",
+      "en": "Khaki",
+      "de": "Khaki"
+     },
+     "hex": "#8a7f5a",
+     "imgs": [
+      "polo-haki.webp",
+      "polo-detay-1-haki.webp",
+      "polo-detay-2-haki.webp",
+      "polo-detay-3-haki.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "polo-siyah.webp",
+      "polo-detay-1-siyah.webp",
+      "polo-detay-2-siyah.webp",
+      "polo-detay-3-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Beyaz",
+      "en": "White",
+      "de": "Weiß"
+     },
+     "hex": "#f7f7f5",
+     "imgs": [
+      "polo-beyaz.webp",
+      "polo-detay-1-beyaz.webp",
+      "polo-detay-2-beyaz.webp",
+      "polo-detay-3-beyaz.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Lacivert",
+      "en": "Navy",
+      "de": "Marineblau"
+     },
+     "hex": "#1f2a44",
+     "imgs": [
+      "polo-lacivert.webp",
+      "polo-detay-1-lacivert.webp",
+      "polo-detay-2-lacivert.webp",
+      "polo-detay-3-lacivert.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bebe Mavisi",
+      "en": "Baby blue",
+      "de": "Hellblau"
+     },
+     "hex": "#a9c9e8",
+     "imgs": [
+      "polo-bebe.webp",
+      "polo-detay-1-bebe.webp",
+      "polo-detay-2-bebe.webp",
+      "polo-detay-3-bebe.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Gri",
+      "en": "Grey",
+      "de": "Grau"
+     },
+     "hex": "#9a9b9d",
+     "imgs": [
+      "polo-gri.webp",
+      "polo-detay-1-gri.webp",
+      "polo-detay-2-gri.webp",
+      "polo-detay-3-gri.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Antrasit",
+      "en": "Anthracite",
+      "de": "Anthrazit"
+     },
+     "hex": "#3a3b3d",
+     "imgs": [
+      "polo-antrasit.webp",
+      "polo-detay-1-antrasit.webp",
+      "polo-detay-2-antrasit.webp",
+      "polo-detay-3-antrasit.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kırmızı",
+      "en": "Red",
+      "de": "Rot"
+     },
+     "hex": "#c62a2f",
+     "imgs": [
+      "polo-kirmizi.webp",
+      "polo-detay-1-kirmizi.webp",
+      "polo-detay-2-kirmizi.webp",
+      "polo-detay-3-kirmizi.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bordo",
+      "en": "Burgundy",
+      "de": "Bordeaux"
+     },
+     "hex": "#6d1f2e",
+     "imgs": [
+      "polo-bordo.webp",
+      "polo-detay-1-bordo.webp",
+      "polo-detay-2-bordo.webp",
+      "polo-detay-3-bordo.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "polo-saks.webp",
+      "polo-detay-1.webp",
+      "polo-detay-2.webp",
+      "polo-detay-3.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "polo-front.webp",
+    "polo-detail-1.webp",
+    "polo-detail-2.webp",
+    "polo-back.webp"
+   ],
+   "stock": true,
+   "card": "polo-haki.webp"
+  },
+  {
+   "id": "sifir-yaka",
+   "cat": "tisort",
+   "name": {
+    "tr": "AT-102 Sıfır Yaka Tişört",
+    "en": "AT-102 Sıfır Yaka Tişört",
+    "de": "AT-102 Rundhals-T-Shirt"
+   },
+   "desc": {
+    "tr": "Süprem veya penye kumaşla, regular ve oversize kalıpta. Galerideki koyu renk örnek oversize kalıbı gösterir.",
+    "en": "Süprem veya penye kumaşla, regular ve oversize kalıpta. Galerideki koyu renk örnek oversize kalıbı gösterir.",
+    "de": "Aus Single Jersey oder gekämmter Baumwolle, in Regular- und Oversize-Schnitt. Das dunkle Beispiel in der Galerie zeigt den Oversize-Schnitt."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "Süprem / penye · %100 pamuk",
+      "en": "Süprem / penye · %100 pamuk",
+      "de": "Single Jersey · 100 % Baumwolle"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "150 – 200 g/m²",
+      "en": "150 – 200 g/m²",
+      "de": "150 – 200 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular · oversize",
+      "en": "Regular · oversize",
+      "de": "Regular · oversize"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Ribana yaka, çift iğne dikişli kol ve etek",
+      "en": "Ribana yaka, çift iğne dikişli kol ve etek",
+      "de": "Rippkragen, Ärmel und Saum mit Doppelnaht"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Kırmızı",
+      "en": "Red",
+      "de": "Rot"
+     },
+     "hex": "#c62a2f",
+     "imgs": [
+      "sy-kirmizi.webp",
+      "sy-detay-1-kirmizi.webp",
+      "sy-detay-2-kirmizi.webp",
+      "sy-detay-3-kirmizi.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "sy-siyah.webp",
+      "sy-detay-1-siyah.webp",
+      "sy-detay-2-siyah.webp",
+      "sy-detay-3-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Beyaz",
+      "en": "White",
+      "de": "Weiß"
+     },
+     "hex": "#f7f7f5",
+     "imgs": [
+      "sy-beyaz.webp",
+      "sy-detay-1-beyaz.webp",
+      "sy-detay-2-beyaz.webp",
+      "sy-detay-3-beyaz.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Lacivert",
+      "en": "Navy",
+      "de": "Marineblau"
+     },
+     "hex": "#1f2a44",
+     "imgs": [
+      "sy-lacivert.webp",
+      "sy-detay-1-lacivert.webp",
+      "sy-detay-2-lacivert.webp",
+      "sy-detay-3-lacivert.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bebe Mavisi",
+      "en": "Baby blue",
+      "de": "Hellblau"
+     },
+     "hex": "#a9c9e8",
+     "imgs": [
+      "sy-bebe.webp",
+      "sy-detay-1-bebe.webp",
+      "sy-detay-2-bebe.webp",
+      "sy-detay-3-bebe.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Gri",
+      "en": "Grey",
+      "de": "Grau"
+     },
+     "hex": "#9a9b9d",
+     "imgs": [
+      "sy-gri.webp",
+      "sy-detay-1.webp",
+      "sy-detay-2.webp",
+      "sy-detay-3.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Antrasit",
+      "en": "Anthracite",
+      "de": "Anthrazit"
+     },
+     "hex": "#3a3b3d",
+     "imgs": [
+      "sy-antrasit.webp",
+      "sy-detay-1-antrasit.webp",
+      "sy-detay-2-antrasit.webp",
+      "sy-detay-3-antrasit.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bordo",
+      "en": "Burgundy",
+      "de": "Bordeaux"
+     },
+     "hex": "#6d1f2e",
+     "imgs": [
+      "sy-bordo.webp",
+      "sy-detay-1-bordo.webp",
+      "sy-detay-2-bordo.webp",
+      "sy-detay-3-bordo.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "sy-saks.webp",
+      "sy-detay-1-saks.webp",
+      "sy-detay-2-saks.webp",
+      "sy-detay-3-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Haki",
+      "en": "Khaki",
+      "de": "Khaki"
+     },
+     "hex": "#8a7f5a",
+     "imgs": [
+      "sy-haki.webp",
+      "sy-detay-1-haki.webp",
+      "sy-detay-2-haki.webp",
+      "sy-detay-3-haki.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "sifir-yaka-front.webp",
+    "sifir-yaka-detail-1.webp",
+    "sifir-yaka-detail-2.webp",
+    "sifir-yaka-back.webp",
+    "oversize-front.webp",
+    "oversize-detail-1.webp",
+    "oversize-detail-2.webp",
+    "oversize-back.webp"
+   ],
+   "stock": true,
+   "card": "sy-kirmizi.webp"
+  },
+  {
+   "id": "ah-101",
+   "cat": "sweatshirt",
+   "name": {
+    "tr": "AH-101 Oversize Hoodie",
+    "en": "AH-101 Oversize Hoodie",
+    "de": "AH-101 Oversize-Hoodie"
+   },
+   "desc": {
+    "tr": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Kapüşonlu, kanguru cepli; düz renk baskı ve nakışa uygun.",
+    "en": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Kapüşonlu, kanguru cepli; düz renk baskı ve nakışa uygun.",
+    "de": "Angerautes 3-Faden-Sweat, Oversize-Schnitt mit überschnittenen Schultern. Mit Kapuze und Kängurutasche; gut für Druck und Stickerei."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "3 iplik şardonlu",
+      "en": "3 iplik şardonlu",
+      "de": "3-Faden-Sweat, angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 320 g/m²",
+      "en": "280 – 320 g/m²",
+      "de": "280 – 320 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Oversize · düşük omuz",
+      "en": "Oversize · düşük omuz",
+      "de": "Oversize · überschnittene Schultern"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – XL",
+      "en": "S – XL",
+      "de": "S – XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Kapüşon, kanguru cep, ribanalı kol ve etek",
+      "en": "Kapüşon, kanguru cep, ribanalı kol ve etek",
+      "de": "Kapuze, Kängurutasche, Rippbündchen an Ärmeln und Saum"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "ah-101-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Koyu Saks",
+      "en": "Dark royal blue",
+      "de": "Dunkles Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "ah-101-koyu-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "ah-101-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Beyaz",
+      "en": "White",
+      "de": "Weiß"
+     },
+     "hex": "#f7f7f5",
+     "imgs": [
+      "ah-101-beyaz.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Gri Melanj",
+      "en": "Grey marl",
+      "de": "Grau meliert"
+     },
+     "hex": "#a7a9ac",
+     "imgs": [
+      "ah-101-gri-melanj.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bej",
+      "en": "Beige",
+      "de": "Beige"
+     },
+     "hex": "#d8c7a8",
+     "imgs": [
+      "ah-101-bej.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Krem – Pembe Ribana",
+      "en": "Cream – pink rib",
+      "de": "Creme – rosa Bündchen"
+     },
+     "hex": "#efe6d2",
+     "imgs": [
+      "ah-101-krem.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Yeşil",
+      "en": "Green",
+      "de": "Grün"
+     },
+     "hex": "#2f7a46",
+     "imgs": [
+      "ah-101-yesil.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Çam Yeşili",
+      "en": "Pine green",
+      "de": "Tannengrün"
+     },
+     "hex": "#2f7a46",
+     "imgs": [
+      "ah-101-cam-yesili.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Hardal",
+      "en": "Mustard",
+      "de": "Senfgelb"
+     },
+     "hex": "#c99a2e",
+     "imgs": [
+      "ah-101-hardal.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "ah-101-front.webp"
+   ],
+   "stock": true,
+   "card": "ah-101-saks.webp"
+  },
+  {
+   "id": "ah-102",
+   "cat": "sweatshirt",
+   "name": {
+    "tr": "AH-102 Fermuarlı Hoodie",
+    "en": "AH-102 Fermuarlı Hoodie",
+    "de": "AH-102 Hoodie mit Reißverschluss"
+   },
+   "desc": {
+    "tr": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Boydan çift yönlü fermuarlı, kapüşonlu, kanguru cepli; düz renk baskı ve nakışa uygun.",
+    "en": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Boydan çift yönlü fermuarlı, kapüşonlu, kanguru cepli; düz renk baskı ve nakışa uygun.",
+    "de": "Angerautes 3-Faden-Sweat, Oversize-Schnitt mit überschnittenen Schultern. Durchgehender Zwei-Wege-Reißverschluss, Kapuze und Kängurutasche; gut für Druck und Stickerei."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "3 iplik şardonlu",
+      "en": "3 iplik şardonlu",
+      "de": "3-Faden-Sweat, angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 320 g/m²",
+      "en": "280 – 320 g/m²",
+      "de": "280 – 320 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Oversize · düşük omuz",
+      "en": "Oversize · düşük omuz",
+      "de": "Oversize · überschnittene Schultern"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – XL",
+      "en": "S – XL",
+      "de": "S – XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Boydan çift yönlü fermuar, kapüşon, kanguru cep, ribanalı kol ve etek",
+      "en": "Boydan çift yönlü fermuar, kapüşon, kanguru cep, ribanalı kol ve etek",
+      "de": "Durchgehender Zwei-Wege-Reißverschluss, Kapuze, Kängurutasche, Rippbündchen"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Lacivert",
+      "en": "Navy",
+      "de": "Marineblau"
+     },
+     "hex": "#1f2a44",
+     "imgs": [
+      "ah-102-lacivert.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Krem",
+      "en": "Cream",
+      "de": "Creme"
+     },
+     "hex": "#efe6d2",
+     "imgs": [
+      "ah-102-krem.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Beyaz",
+      "en": "White",
+      "de": "Weiß"
+     },
+     "hex": "#f7f7f5",
+     "imgs": [
+      "ah-102-beyaz.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "ah-102-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Camel",
+      "en": "Camel",
+      "de": "Camel"
+     },
+     "hex": "#b98a55",
+     "imgs": [
+      "ah-102-camel.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "ah-102-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bordo",
+      "en": "Burgundy",
+      "de": "Bordeaux"
+     },
+     "hex": "#6d1f2e",
+     "imgs": [
+      "ah-102-bordo.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kahverengi",
+      "en": "Brown",
+      "de": "Braun"
+     },
+     "hex": "#6b4a33",
+     "imgs": [
+      "ah-102-kahverengi.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kırmızı",
+      "en": "Red",
+      "de": "Rot"
+     },
+     "hex": "#c62a2f",
+     "imgs": [
+      "ah-102-kirmizi.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "ah-102-front.webp"
+   ],
+   "stock": true,
+   "card": "ah-102-lacivert.webp"
+  },
+  {
+   "id": "as-101",
+   "cat": "sweatshirt",
+   "name": {
+    "tr": "AS-101 Oversize Sıfır Yaka Sweatshirt",
+    "en": "AS-101 Oversize Sıfır Yaka Sweatshirt",
+    "de": "AS-101 Oversize-Sweatshirt mit Rundhals"
+   },
+   "desc": {
+    "tr": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Ribanalı yaka, kol ağzı ve etek; düz renk baskı ve nakışa uygun.",
+    "en": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Ribanalı yaka, kol ağzı ve etek; düz renk baskı ve nakışa uygun.",
+    "de": "Angerautes 3-Faden-Sweat, Oversize-Schnitt mit überschnittenen Schultern. Rippbündchen an Kragen, Ärmeln und Saum; gut für Druck und Stickerei."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "3 iplik şardonlu",
+      "en": "3 iplik şardonlu",
+      "de": "3-Faden-Sweat, angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 320 g/m²",
+      "en": "280 – 320 g/m²",
+      "de": "280 – 320 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Oversize · düşük omuz",
+      "en": "Oversize · düşük omuz",
+      "de": "Oversize · überschnittene Schultern"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – XL",
+      "en": "S – XL",
+      "de": "S – XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Ribanalı yaka, kol ağzı ve etek",
+      "en": "Ribanalı yaka, kol ağzı ve etek",
+      "de": "Rippbündchen an Kragen, Ärmeln und Saum"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Camel",
+      "en": "Camel",
+      "de": "Camel"
+     },
+     "hex": "#b98a55",
+     "imgs": [
+      "as-101-camel.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Mor",
+      "en": "Purple",
+      "de": "Lila"
+     },
+     "hex": "#5c3b8a",
+     "imgs": [
+      "as-101-mor.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bebe Mavisi",
+      "en": "Baby blue",
+      "de": "Hellblau"
+     },
+     "hex": "#a9c9e8",
+     "imgs": [
+      "as-101-bebe.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "as-101-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Beyaz",
+      "en": "White",
+      "de": "Weiß"
+     },
+     "hex": "#f7f7f5",
+     "imgs": [
+      "as-101-beyaz.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "as-101-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Gri Melanj",
+      "en": "Grey marl",
+      "de": "Grau meliert"
+     },
+     "hex": "#a7a9ac",
+     "imgs": [
+      "as-101-gri-melanj.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Yeşil",
+      "en": "Green",
+      "de": "Grün"
+     },
+     "hex": "#2f7a46",
+     "imgs": [
+      "as-101-yesil.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Taş – Pembe Ribana",
+      "en": "Stone – pink rib",
+      "de": "Stein – rosa Bündchen"
+     },
+     "hex": "#cfc6b4",
+     "imgs": [
+      "as-101-tas.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "as-101-front.webp"
+   ],
+   "stock": true,
+   "card": "as-101-camel.webp"
+  },
+  {
+   "id": "as-102",
+   "cat": "sweatshirt",
+   "name": {
+    "tr": "AS-102 Yarım Fermuarlı Sweatshirt",
+    "en": "AS-102 Yarım Fermuarlı Sweatshirt",
+    "de": "AS-102 Sweatshirt mit halbem Reißverschluss"
+   },
+   "desc": {
+    "tr": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Dik yaka ve yarım fermuarlı; düz renk baskı ve nakışa uygun.",
+    "en": "3 iplik şardonlu kumaş, düşük omuzlu oversize kalıp. Dik yaka ve yarım fermuarlı; düz renk baskı ve nakışa uygun.",
+    "de": "Angerautes 3-Faden-Sweat, Oversize-Schnitt mit überschnittenen Schultern. Stehkragen und halber Reißverschluss; gut für Druck und Stickerei."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "3 iplik şardonlu",
+      "en": "3 iplik şardonlu",
+      "de": "3-Faden-Sweat, angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 320 g/m²",
+      "en": "280 – 320 g/m²",
+      "de": "280 – 320 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Oversize · düşük omuz",
+      "en": "Oversize · düşük omuz",
+      "de": "Oversize · überschnittene Schultern"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – XL",
+      "en": "S – XL",
+      "de": "S – XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Dik yaka, yarım fermuar, ribanalı kol ve etek",
+      "en": "Dik yaka, yarım fermuar, ribanalı kol ve etek",
+      "de": "Stehkragen, halber Reißverschluss, Rippbündchen an Ärmeln und Saum"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [
+    {
+     "name": {
+      "tr": "Siyah",
+      "en": "Black",
+      "de": "Schwarz"
+     },
+     "hex": "#151515",
+     "imgs": [
+      "as-102-siyah.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Saks Mavisi",
+      "en": "Royal blue",
+      "de": "Royalblau"
+     },
+     "hex": "#2a5fb0",
+     "imgs": [
+      "as-102-saks.webp"
+     ]
+    },
+    {
+     "name": {
+      "tr": "Taş",
+      "en": "Stone",
+      "de": "Stein"
+     },
+     "hex": "#cfc6b4",
+     "imgs": [
+      "as-102-tas.webp"
+     ]
+    }
+   ],
+   "imgs": [
+    "as-102-front.webp"
+   ],
+   "stock": true,
+   "card": "as-102-siyah.webp"
+  },
+  {
+   "id": "esofman-alti",
+   "cat": "alt-giyim",
+   "name": {
+    "tr": "Eşofman Altı",
+    "en": "Eşofman Altı",
+    "de": "Jogginghose"
+   },
+   "desc": {
+    "tr": "Lastikli bel, bağcık ve yan ceplerle rahat kesim eşofman altı.",
+    "en": "Lastikli bel, bağcık ve yan ceplerle rahat kesim eşofman altı.",
+    "de": "Bequeme Jogginghose mit Gummibund, Kordel und Seitentaschen."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "en": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "de": "2- oder 3-Faden-Sweat · angeraut oder nicht angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 350 g/m²",
+      "en": "280 – 350 g/m²",
+      "de": "280 – 350 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular",
+      "en": "Regular",
+      "de": "Regular"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Lastikli bel ve bağcık, yan cepler",
+      "en": "Lastikli bel ve bağcık, yan cepler",
+      "de": "Gummibund mit Kordel, Seitentaschen"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [],
+   "imgs": [
+    "esofman-front.webp",
+    "esofman-detail-1.webp",
+    "esofman-back.webp"
+   ],
+   "stock": false,
+   "card": "esofman-front.webp"
+  },
+  {
+   "id": "jogger",
+   "cat": "alt-giyim",
+   "name": {
+    "tr": "Jogger",
+    "en": "Jogger",
+    "de": "Jogger"
+   },
+   "desc": {
+    "tr": "Ribanalı paçası ve daha dar kalıbıyla eşofman altının modern hali.",
+    "en": "Ribanalı paçası ve daha dar kalıbıyla eşofman altının modern hali.",
+    "de": "Die moderne Variante der Jogginghose mit Rippbündchen am Bein und schmalerem Schnitt."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "en": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "de": "2- oder 3-Faden-Sweat · angeraut oder nicht angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 350 g/m²",
+      "en": "280 – 350 g/m²",
+      "de": "280 – 350 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Slim · regular",
+      "en": "Slim · regular",
+      "de": "Slim · regular"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Lastikli bel ve bağcık, ribanalı paça, yan cepler",
+      "en": "Lastikli bel ve bağcık, ribanalı paça, yan cepler",
+      "de": "Gummibund mit Kordel, Beinbündchen, Seitentaschen"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [],
+   "imgs": [
+    "jogger-front.webp",
+    "jogger-back.webp"
+   ],
+   "stock": false,
+   "card": "jogger-front.webp"
+  },
+  {
+   "id": "sort",
+   "cat": "alt-giyim",
+   "name": {
+    "tr": "Şort",
+    "en": "Şort",
+    "de": "Shorts"
+   },
+   "desc": {
+    "tr": "Lastikli bel ve yan ceplerle; tek başına ya da şortlu takımın parçası olarak.",
+    "en": "Lastikli bel ve yan ceplerle; tek başına ya da şortlu takımın parçası olarak.",
+    "de": "Mit Gummibund und Seitentaschen; einzeln oder als Teil eines Shorts-Sets."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "2 iplik veya süprem · %100 pamuk",
+      "en": "2 iplik veya süprem · %100 pamuk",
+      "de": "2-Faden-Sweat oder Single Jersey · 100 % Baumwolle"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "220 – 300 g/m²",
+      "en": "220 – 300 g/m²",
+      "de": "220 – 300 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular",
+      "en": "Regular",
+      "de": "Regular"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Lastikli bel ve bağcık, yan cepler",
+      "en": "Lastikli bel ve bağcık, yan cepler",
+      "de": "Gummibund mit Kordel, Seitentaschen"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [],
+   "imgs": [
+    "sort-front.webp",
+    "sort-back.webp"
+   ],
+   "stock": false,
+   "card": "sort-front.webp"
+  },
+  {
+   "id": "sortlu-takim",
+   "cat": "takimlar",
+   "name": {
+    "tr": "Şortlu Takım",
+    "en": "Şortlu Takım",
+    "de": "Shorts-Set"
+   },
+   "desc": {
+    "tr": "Aynı renkte tişört ve şorttan oluşan yazlık takım.",
+    "en": "Aynı renkte tişört ve şorttan oluşan yazlık takım.",
+    "de": "Sommerset aus T-Shirt und Shorts in derselben Farbe."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "Üst: süprem · Alt: 2 iplik veya süprem",
+      "en": "Üst: süprem · Alt: 2 iplik veya süprem",
+      "de": "Oberteil: Single Jersey · Hose: 2-Faden-Sweat oder Single Jersey"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "Üst 160 – 200 · Alt 220 – 300 g/m²",
+      "en": "Üst 160 – 200 · Alt 220 – 300 g/m²",
+      "de": "Oberteil 160 – 200 · Hose 220 – 300 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular · oversize",
+      "en": "Regular · oversize",
+      "de": "Regular · oversize"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Tişört ve şort aynı renkte, takım olarak",
+      "en": "Tişört ve şort aynı renkte, takım olarak",
+      "de": "T-Shirt und Shorts in derselben Farbe, als Set"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [],
+   "imgs": [
+    "sortlu-takim-front.webp",
+    "sortlu-takim-detail-1.webp",
+    "sortlu-takim-detail-2.webp",
+    "sortlu-takim-back.webp"
+   ],
+   "stock": false,
+   "card": "sortlu-takim-front.webp"
+  },
+  {
+   "id": "sweatshirt-takim",
+   "cat": "takimlar",
+   "name": {
+    "tr": "Sweatshirt Takım",
+    "en": "Sweatshirt Takım",
+    "de": "Sweatshirt-Set"
+   },
+   "desc": {
+    "tr": "Aynı kumaş ve renkte sweatshirt ve eşofman altından oluşan takım.",
+    "en": "Aynı kumaş ve renkte sweatshirt ve eşofman altından oluşan takım.",
+    "de": "Set aus Sweatshirt und Jogginghose in gleichem Stoff und gleicher Farbe."
+   },
+   "note": {
+    "tr": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "en": "Kumaş türü, gramaj ve kalıp tercihinize göre değiştirilebilir. Farklı seçenekler için bize yazın.",
+    "de": "Stoffart, Grammatur und Schnitt lassen sich nach Wunsch anpassen. Schreiben Sie uns für weitere Optionen."
+   },
+   "specs": [
+    [
+     {
+      "tr": "Standart kumaş",
+      "en": "Standart kumaş",
+      "de": "Standardstoff"
+     },
+     {
+      "tr": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "en": "2 iplik veya 3 iplik · şardonlu / şardonsuz",
+      "de": "2- oder 3-Faden-Sweat · angeraut oder nicht angeraut"
+     }
+    ],
+    [
+     {
+      "tr": "Standart gramaj",
+      "en": "Standart gramaj",
+      "de": "Standardgrammatur"
+     },
+     {
+      "tr": "280 – 350 g/m²",
+      "en": "280 – 350 g/m²",
+      "de": "280 – 350 g/m²"
+     }
+    ],
+    [
+     {
+      "tr": "Kalıp",
+      "en": "Kalıp",
+      "de": "Schnitt"
+     },
+     {
+      "tr": "Regular · oversize",
+      "en": "Regular · oversize",
+      "de": "Regular · oversize"
+     }
+    ],
+    [
+     {
+      "tr": "Bedenler",
+      "en": "Bedenler",
+      "de": "Größen"
+     },
+     {
+      "tr": "S – 3XL",
+      "en": "S – 3XL",
+      "de": "S – 3XL"
+     }
+    ],
+    [
+     {
+      "tr": "Detaylar",
+      "en": "Detaylar",
+      "de": "Details"
+     },
+     {
+      "tr": "Sweatshirt ve eşofman altı aynı kumaş ve renkte",
+      "en": "Sweatshirt ve eşofman altı aynı kumaş ve renkte",
+      "de": "Sweatshirt und Jogginghose in gleichem Stoff und gleicher Farbe"
+     }
+    ],
+    [
+     {
+      "tr": "Uygulamalar",
+      "en": "Uygulamalar",
+      "de": "Veredelung"
+     },
+     {
+      "tr": "Baskı · nakış · özel etiket",
+      "en": "Baskı · nakış · özel etiket",
+      "de": "Druck · Stickerei · eigenes Label"
+     }
+    ]
+   ],
+   "colors": [],
+   "imgs": [
+    "sweatshirt-takim-front.webp",
+    "sweatshirt-takim-back.webp"
+   ],
+   "stock": false,
+   "card": "sweatshirt-takim-front.webp"
+  }
+ ]
+}
